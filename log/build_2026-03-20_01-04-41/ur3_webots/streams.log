@@ -1,0 +1,36 @@
+[0.793s] Invoking command in '/home/kuan/Work_Space/ros_ur/src/ur3_webots': CMAKE_PREFIX_PATH=/home/kuan/Work_Space/ros_ur/install/webots_ros2_control:/home/kuan/Work_Space/ros_ur/install/webots_ros2_driver:/home/kuan/Work_Space/ros_ur/install/ur_moveit_config:/home/kuan/Work_Space/ros_ur/install/webots_ros2_msgs:/home/kuan/Work_Space/ros_ur/install/ur_description:/home/kuan/Work_Space/ros_ur/install/robotiq_description:/home/kuan/Work_Space/ros_ur/install/ur3_moveit_config:/home/kuan/Work_Space/ros_ur/install/ur:/home/kuan/Work_Space/ros_ur/install/ur_calibration:/home/kuan/Work_Space/ros_ur/install/ur_robot_driver:/home/kuan/Work_Space/ros_ur/install/ur_bringup:/home/kuan/Work_Space/ros_ur/install/ur_controllers:/home/kuan/Work_Space/ros_ur/install/ur_msgs:/home/kuan/Work_Space/ros_ur/install/ur_dashboard_msgs:/home/kuan/Work_Space/ros_ur/install/ur_client_library:/home/kuan/Work_Space/ros_ur/install/robotiq_hardware_tests:/home/kuan/Work_Space/ros_ur/install/robotiq_driver:/home/kuan/Work_Space/ros_ur/install/serial:/home/kuan/Work_Space/ros_ur/install/robotiq_controllers PYTHONPATH=/home/kuan/Work_Space/ros_ur/build/ur3_webots/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/kuan/Work_Space/ros_ur/install/ur3_webots/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/ur3_webots build --build-base /home/kuan/Work_Space/ros_ur/build/ur3_webots/build install --record /home/kuan/Work_Space/ros_ur/build/ur3_webots/install.log --single-version-externally-managed install_data
+[0.935s] /home/kuan/.local/lib/python3.10/site-packages/setuptools/_distutils/dist.py:289: UserWarning: Unknown distribution option: 'tests_require'
+[0.935s]   warnings.warn(msg)
+[1.040s] running egg_info
+[1.056s] writing ../../build/ur3_webots/ur3_webots.egg-info/PKG-INFO
+[1.057s] writing dependency_links to ../../build/ur3_webots/ur3_webots.egg-info/dependency_links.txt
+[1.057s] writing entry points to ../../build/ur3_webots/ur3_webots.egg-info/entry_points.txt
+[1.057s] writing requirements to ../../build/ur3_webots/ur3_webots.egg-info/requires.txt
+[1.057s] writing top-level names to ../../build/ur3_webots/ur3_webots.egg-info/top_level.txt
+[1.092s] reading manifest file '../../build/ur3_webots/ur3_webots.egg-info/SOURCES.txt'
+[1.093s] writing manifest file '../../build/ur3_webots/ur3_webots.egg-info/SOURCES.txt'
+[1.093s] running build
+[1.093s] running build_py
+[1.094s] copying ur3_webots/__init__.py -> /home/kuan/Work_Space/ros_ur/build/ur3_webots/build/lib/ur3_webots
+[1.094s] copying ur3_webots/follow_joint_trajectory_client.py -> /home/kuan/Work_Space/ros_ur/build/ur3_webots/build/lib/ur3_webots
+[1.094s] copying ur3_webots/ur3e_controller.py -> /home/kuan/Work_Space/ros_ur/build/ur3_webots/build/lib/ur3_webots
+[1.094s] running install
+[1.098s] running install_lib
+[1.116s] running install_data
+[1.116s] copying resource/ur3_webots -> /home/kuan/Work_Space/ros_ur/install/ur3_webots/share/ament_index/resource_index/packages
+[1.116s] copying package.xml -> /home/kuan/Work_Space/ros_ur/install/ur3_webots/share/ur3_webots
+[1.117s] copying README.md -> /home/kuan/Work_Space/ros_ur/install/ur3_webots/share/ur3_webots
+[1.117s] copying launch/robot_launch.py -> /home/kuan/Work_Space/ros_ur/install/ur3_webots/share/ur3_webots/launch
+[1.117s] copying launch/sim_ur3_robotiq.launch.py -> /home/kuan/Work_Space/ros_ur/install/ur3_webots/share/ur3_webots/launch
+[1.117s] copying config/ur3e_controller.yaml -> /home/kuan/Work_Space/ros_ur/install/ur3_webots/share/ur3_webots/config
+[1.117s] copying urdf/ur3_robotiq_moveit.urdf -> /home/kuan/Work_Space/ros_ur/install/ur3_webots/share/ur3_webots/urdf
+[1.117s] copying urdf/ur3_robotiq_webots.urdf.xacro -> /home/kuan/Work_Space/ros_ur/install/ur3_webots/share/ur3_webots/urdf
+[1.118s] copying urdf/ur3_robotiq_moveit.urdf.xacro -> /home/kuan/Work_Space/ros_ur/install/ur3_webots/share/ur3_webots/urdf
+[1.118s] copying worlds/ur3e_sim.wbt -> /home/kuan/Work_Space/ros_ur/install/ur3_webots/share/ur3_webots/worlds
+[1.118s] running install_egg_info
+[1.137s] removing '/home/kuan/Work_Space/ros_ur/install/ur3_webots/lib/python3.10/site-packages/ur3_webots-0.0.0-py3.10.egg-info' (and everything under it)
+[1.137s] Copying ../../build/ur3_webots/ur3_webots.egg-info to /home/kuan/Work_Space/ros_ur/install/ur3_webots/lib/python3.10/site-packages/ur3_webots-0.0.0-py3.10.egg-info
+[1.137s] running install_scripts
+[1.275s] Installing ur3e_controller script to /home/kuan/Work_Space/ros_ur/install/ur3_webots/lib/ur3_webots
+[1.276s] writing list of installed files to '/home/kuan/Work_Space/ros_ur/build/ur3_webots/install.log'
+[1.307s] Invoked command in '/home/kuan/Work_Space/ros_ur/src/ur3_webots' returned '0': CMAKE_PREFIX_PATH=/home/kuan/Work_Space/ros_ur/install/webots_ros2_control:/home/kuan/Work_Space/ros_ur/install/webots_ros2_driver:/home/kuan/Work_Space/ros_ur/install/ur_moveit_config:/home/kuan/Work_Space/ros_ur/install/webots_ros2_msgs:/home/kuan/Work_Space/ros_ur/install/ur_description:/home/kuan/Work_Space/ros_ur/install/robotiq_description:/home/kuan/Work_Space/ros_ur/install/ur3_moveit_config:/home/kuan/Work_Space/ros_ur/install/ur:/home/kuan/Work_Space/ros_ur/install/ur_calibration:/home/kuan/Work_Space/ros_ur/install/ur_robot_driver:/home/kuan/Work_Space/ros_ur/install/ur_bringup:/home/kuan/Work_Space/ros_ur/install/ur_controllers:/home/kuan/Work_Space/ros_ur/install/ur_msgs:/home/kuan/Work_Space/ros_ur/install/ur_dashboard_msgs:/home/kuan/Work_Space/ros_ur/install/ur_client_library:/home/kuan/Work_Space/ros_ur/install/robotiq_hardware_tests:/home/kuan/Work_Space/ros_ur/install/robotiq_driver:/home/kuan/Work_Space/ros_ur/install/serial:/home/kuan/Work_Space/ros_ur/install/robotiq_controllers PYTHONPATH=/home/kuan/Work_Space/ros_ur/build/ur3_webots/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/kuan/Work_Space/ros_ur/install/ur3_webots/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/ur3_webots build --build-base /home/kuan/Work_Space/ros_ur/build/ur3_webots/build install --record /home/kuan/Work_Space/ros_ur/build/ur3_webots/install.log --single-version-externally-managed install_data

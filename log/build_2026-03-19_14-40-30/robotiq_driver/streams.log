@@ -1,0 +1,143 @@
+[0.028s] Invoking command in '/home/kuan/Work_Space/ros_ur/build/robotiq_driver': AMENT_PREFIX_PATH=/home/kuan/Work_Space/ros_ur/install/serial:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/kuan/Work_Space/ros_ur/install/serial:/home/kuan/Work_Space/ros_ur/install/ur3_moveit_config:/home/kuan/Work_Space/ros_ur/install/webots_ros2_control:/home/kuan/Work_Space/ros_ur/install/webots_ros2_driver:/home/kuan/Work_Space/ros_ur/install/webots_ros2_msgs:/home/kuan/Work_Space/ros_ur/install/ur_moveit_config:/home/kuan/Work_Space/ros_ur/install/ur_description:/home/kuan/Work_Space/ros_ur/install/robotiq_description:/home/kuan/rviz2_ws/install:/home/kuan/Work_Space/ros_ur/install/webots_ros2:/home/kuan/Work_Space/ros_ur/install/ur3_webots:/home/kuan/Work_Space/ros_ur/install/ur3_vision:/opt/ros/humble LD_LIBRARY_PATH=/home/kuan/Work_Space/ros_ur/install/serial/lib:${LD_LIBRARY_PATH} /usr/bin/cmake /home/kuan/Work_Space/ros_ur/src/ros2_robotiq_gripper/robotiq_driver -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/kuan/Work_Space/ros_ur/install/robotiq_driver
+[0.332s] -- The CXX compiler identification is GNU 11.4.0
+[0.360s] -- Detecting CXX compiler ABI info
+[0.733s] -- Detecting CXX compiler ABI info - done
+[0.763s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.763s] -- Detecting CXX compile features
+[0.765s] -- Detecting CXX compile features - done
+[0.787s] -- Found ament_cmake: 1.3.13 (/opt/ros/humble/share/ament_cmake/cmake)
+[2.461s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[2.644s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[2.771s] -- Found hardware_interface: 2.53.1 (/opt/ros/humble/share/hardware_interface/cmake)
+[2.967s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[2.992s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[3.038s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[3.069s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[3.107s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[3.806s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[3.813s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[3.873s] -- Found TinyXML2 via Config file: TinyXML2_DIR-NOTFOUND
+[4.099s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[4.112s] -- Found TinyXML2 via Config file: TinyXML2_DIR-NOTFOUND
+[4.148s] -- Found FastRTPS: /opt/ros/humble/include  
+[4.155s] -- Found TinyXML2 via Config file: TinyXML2_DIR-NOTFOUND
+[4.175s] -- Found TinyXML2 via Config file: TinyXML2_DIR-NOTFOUND
+[4.205s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[4.229s] -- Looking for C++ include pthread.h
+[4.604s] -- Looking for C++ include pthread.h - found
+[4.607s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[4.990s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[4.999s] -- Found Threads: TRUE  
+[5.136s] -- Found serial: 1.2.1 (/home/kuan/Work_Space/ros_ur/install/serial/share/serial/cmake)
+[5.190s] -- Found ament_cmake_gtest: 1.3.13 (/opt/ros/humble/share/ament_cmake_gtest/cmake)
+[5.204s] -- Found ament_cmake_gmock: 1.3.13 (/opt/ros/humble/share/ament_cmake_gmock/cmake)
+[5.211s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[5.227s] -- Found ros2_control_test_assets: 2.53.1 (/opt/ros/humble/share/ros2_control_test_assets/cmake)
+[5.844s] -- Found gmock sources under '/opt/ros/humble/src/gmock_vendor': C++ tests using 'Google Mock' will be built
+[6.057s] -- The C compiler identification is GNU 11.4.0
+[6.086s] -- Detecting C compiler ABI info
+[6.417s] -- Detecting C compiler ABI info - done
+[6.447s] -- Check for working C compiler: /usr/bin/cc - skipped
+[6.448s] -- Detecting C compile features
+[6.448s] -- Detecting C compile features - done
+[6.471s] -- Found gtest sources under '/opt/ros/humble/src/gtest_vendor': C++ tests using 'Google Test' will be built
+[6.787s] -- Configuring done
+[6.961s] -- Generating done
+[7.060s] -- Build files have been written to: /home/kuan/Work_Space/ros_ur/build/robotiq_driver
+[7.134s] Invoked command in '/home/kuan/Work_Space/ros_ur/build/robotiq_driver' returned '0': AMENT_PREFIX_PATH=/home/kuan/Work_Space/ros_ur/install/serial:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/kuan/Work_Space/ros_ur/install/serial:/home/kuan/Work_Space/ros_ur/install/ur3_moveit_config:/home/kuan/Work_Space/ros_ur/install/webots_ros2_control:/home/kuan/Work_Space/ros_ur/install/webots_ros2_driver:/home/kuan/Work_Space/ros_ur/install/webots_ros2_msgs:/home/kuan/Work_Space/ros_ur/install/ur_moveit_config:/home/kuan/Work_Space/ros_ur/install/ur_description:/home/kuan/Work_Space/ros_ur/install/robotiq_description:/home/kuan/rviz2_ws/install:/home/kuan/Work_Space/ros_ur/install/webots_ros2:/home/kuan/Work_Space/ros_ur/install/ur3_webots:/home/kuan/Work_Space/ros_ur/install/ur3_vision:/opt/ros/humble LD_LIBRARY_PATH=/home/kuan/Work_Space/ros_ur/install/serial/lib:${LD_LIBRARY_PATH} /usr/bin/cmake /home/kuan/Work_Space/ros_ur/src/ros2_robotiq_gripper/robotiq_driver -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/kuan/Work_Space/ros_ur/install/robotiq_driver
+[7.135s] Invoking command in '/home/kuan/Work_Space/ros_ur/build/robotiq_driver': AMENT_PREFIX_PATH=/home/kuan/Work_Space/ros_ur/install/serial:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/kuan/Work_Space/ros_ur/install/serial:/home/kuan/Work_Space/ros_ur/install/ur3_moveit_config:/home/kuan/Work_Space/ros_ur/install/webots_ros2_control:/home/kuan/Work_Space/ros_ur/install/webots_ros2_driver:/home/kuan/Work_Space/ros_ur/install/webots_ros2_msgs:/home/kuan/Work_Space/ros_ur/install/ur_moveit_config:/home/kuan/Work_Space/ros_ur/install/ur_description:/home/kuan/Work_Space/ros_ur/install/robotiq_description:/home/kuan/rviz2_ws/install:/home/kuan/Work_Space/ros_ur/install/webots_ros2:/home/kuan/Work_Space/ros_ur/install/ur3_webots:/home/kuan/Work_Space/ros_ur/install/ur3_vision:/opt/ros/humble LD_LIBRARY_PATH=/home/kuan/Work_Space/ros_ur/install/serial/lib:${LD_LIBRARY_PATH} /usr/bin/cmake --build /home/kuan/Work_Space/ros_ur/build/robotiq_driver -- -j16 -l16
+[7.464s] [  4%] [32mBuilding CXX object CMakeFiles/robotiq_driver.dir/src/hardware_interface.cpp.o[0m
+[7.486s] [  8%] [32mBuilding CXX object CMakeFiles/robotiq_driver.dir/src/crc_utils.cpp.o[0m
+[7.496s] [ 12%] [32mBuilding CXX object gmock/CMakeFiles/gmock_main.dir/src/gmock_main.cc.o[0m
+[7.499s] [ 16%] [32mBuilding CXX object CMakeFiles/robotiq_driver.dir/src/data_utils.cpp.o[0m
+[7.499s] [ 29%] [32mBuilding CXX object gmock/CMakeFiles/gmock.dir/src/gmock-all.cc.o[0m
+[7.504s] [ 20%] [32mBuilding CXX object CMakeFiles/robotiq_driver.dir/src/default_driver.cpp.o[0m
+[7.504s] [ 25%] [32mBuilding CXX object gmock/CMakeFiles/gmock.dir/opt/ros/humble/src/gtest_vendor/src/gtest-all.cc.o[0m
+[7.522s] [ 33%] [32mBuilding CXX object CMakeFiles/robotiq_driver.dir/src/default_serial_factory.cpp.o[0m
+[7.522s] [ 37%] [32mBuilding CXX object CMakeFiles/robotiq_driver.dir/src/default_driver_factory.cpp.o[0m
+[7.522s] [ 41%] [32mBuilding CXX object CMakeFiles/robotiq_driver.dir/src/default_serial.cpp.o[0m
+[7.534s] [ 45%] [32mBuilding CXX object CMakeFiles/robotiq_driver.dir/src/fake/fake_driver.cpp.o[0m
+[14.785s] [ 50%] [32m[1mLinking CXX static library libgmock_main.a[0m
+[15.122s] [ 50%] Built target gmock_main
+[22.336s] In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+[22.336s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+[22.336s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+[22.336s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+[22.336s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+[22.336s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+[22.336s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+[22.336s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+[22.336s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[22.340s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[22.340s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+[22.340s]                  from [01m[K/home/kuan/Work_Space/ros_ur/src/ros2_robotiq_gripper/robotiq_driver/include/robotiq_driver/hardware_interface.hpp:48[m[K,
+[22.340s]                  from [01m[K/home/kuan/Work_Space/ros_ur/src/ros2_robotiq_gripper/robotiq_driver/src/hardware_interface.cpp:36[m[K:
+[22.340s] [01m[K/home/kuan/Work_Space/ros_ur/src/ros2_robotiq_gripper/robotiq_driver/src/hardware_interface.cpp:[m[K In member function ‘[01m[Kvirtual hardware_interface::CallbackReturn robotiq_driver::RobotiqGripperHardwareInterface::on_init(const hardware_interface::HardwareInfo&)[m[K’:
+[22.341s] [01m[K/home/kuan/Work_Space/ros_ur/src/ros2_robotiq_gripper/robotiq_driver/src/hardware_interface.cpp:108:27:[m[K [01;35m[Kwarning: [m[Ktoo many arguments for format [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wformat-extra-args-Wformat-extra-args]8;;[m[K]
+[22.341s]   108 |     RCLCPP_FATAL(kLogger, [01;35m[K"Joint '%s' has does not have expected '%s' interface."[m[K, joint.name.c_str(),
+[22.341s]       |                           [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[22.400s] [ 54%] [32m[1mLinking CXX static library libgmock.a[0m
+[22.731s] [ 54%] Built target gmock
+[25.398s] [ 58%] [32m[1mLinking CXX shared library librobotiq_driver.so[0m
+[25.644s] [ 58%] Built target robotiq_driver
+[25.673s] [ 70%] [32mBuilding CXX object tests/CMakeFiles/test_default_driver_factory.dir/test_default_driver_factory.cpp.o[0m
+[25.673s] [ 75%] [32mBuilding CXX object tests/CMakeFiles/test_data_utils.dir/test_data_utils.cpp.o[0m
+[25.673s] [ 75%] [32mBuilding CXX object tests/CMakeFiles/test_robotiq_gripper_hardware_interface.dir/test_robotiq_gripper_hardware_interface.cpp.o[0m
+[25.674s] [ 75%] [32mBuilding CXX object tests/CMakeFiles/test_crc_utils.dir/test_crc_utils.cpp.o[0m
+[25.677s] [ 79%] [32mBuilding CXX object tests/CMakeFiles/test_default_serial_factory.dir/test_default_serial_factory.cpp.o[0m
+[27.027s] [ 83%] [32m[1mLinking CXX executable test_crc_utils[0m
+[27.360s] [ 87%] [32m[1mLinking CXX executable test_data_utils[0m
+[27.479s] [ 87%] Built target test_crc_utils
+[27.799s] [ 87%] Built target test_data_utils
+[29.609s] [ 91%] [32m[1mLinking CXX executable test_default_serial_factory[0m
+[30.103s] [ 91%] Built target test_default_serial_factory
+[31.374s] [ 95%] [32m[1mLinking CXX executable test_robotiq_gripper_hardware_interface[0m
+[31.706s] [ 95%] Built target test_robotiq_gripper_hardware_interface
+[32.066s] [100%] [32m[1mLinking CXX executable test_default_driver_factory[0m
+[32.426s] [100%] Built target test_default_driver_factory
+[32.440s] Invoked command in '/home/kuan/Work_Space/ros_ur/build/robotiq_driver' returned '0': AMENT_PREFIX_PATH=/home/kuan/Work_Space/ros_ur/install/serial:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/kuan/Work_Space/ros_ur/install/serial:/home/kuan/Work_Space/ros_ur/install/ur3_moveit_config:/home/kuan/Work_Space/ros_ur/install/webots_ros2_control:/home/kuan/Work_Space/ros_ur/install/webots_ros2_driver:/home/kuan/Work_Space/ros_ur/install/webots_ros2_msgs:/home/kuan/Work_Space/ros_ur/install/ur_moveit_config:/home/kuan/Work_Space/ros_ur/install/ur_description:/home/kuan/Work_Space/ros_ur/install/robotiq_description:/home/kuan/rviz2_ws/install:/home/kuan/Work_Space/ros_ur/install/webots_ros2:/home/kuan/Work_Space/ros_ur/install/ur3_webots:/home/kuan/Work_Space/ros_ur/install/ur3_vision:/opt/ros/humble LD_LIBRARY_PATH=/home/kuan/Work_Space/ros_ur/install/serial/lib:${LD_LIBRARY_PATH} /usr/bin/cmake --build /home/kuan/Work_Space/ros_ur/build/robotiq_driver -- -j16 -l16
+[32.442s] Invoking command in '/home/kuan/Work_Space/ros_ur/build/robotiq_driver': AMENT_PREFIX_PATH=/home/kuan/Work_Space/ros_ur/install/serial:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/kuan/Work_Space/ros_ur/install/serial:/home/kuan/Work_Space/ros_ur/install/ur3_moveit_config:/home/kuan/Work_Space/ros_ur/install/webots_ros2_control:/home/kuan/Work_Space/ros_ur/install/webots_ros2_driver:/home/kuan/Work_Space/ros_ur/install/webots_ros2_msgs:/home/kuan/Work_Space/ros_ur/install/ur_moveit_config:/home/kuan/Work_Space/ros_ur/install/ur_description:/home/kuan/Work_Space/ros_ur/install/robotiq_description:/home/kuan/rviz2_ws/install:/home/kuan/Work_Space/ros_ur/install/webots_ros2:/home/kuan/Work_Space/ros_ur/install/ur3_webots:/home/kuan/Work_Space/ros_ur/install/ur3_vision:/opt/ros/humble LD_LIBRARY_PATH=/home/kuan/Work_Space/ros_ur/install/serial/lib:${LD_LIBRARY_PATH} /usr/bin/cmake --install /home/kuan/Work_Space/ros_ur/build/robotiq_driver
+[32.450s] -- Install configuration: ""
+[32.450s] -- Execute custom install script
+[32.451s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/robotiq_driver/share/robotiq_driver//hardware_interface_plugin.xml
+[32.462s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/robotiq_driver/share/robotiq_driver/environment/library_path.sh
+[32.473s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/robotiq_driver/share/robotiq_driver/environment/library_path.dsv
+[32.484s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/robotiq_driver/include/robotiq_driver/crc_utils.hpp
+[32.495s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/robotiq_driver/include/robotiq_driver/data_utils.hpp
+[32.505s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/robotiq_driver/include/robotiq_driver/default_driver.hpp
+[32.516s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/robotiq_driver/include/robotiq_driver/default_driver_factory.hpp
+[32.526s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/robotiq_driver/include/robotiq_driver/default_serial.hpp
+[32.537s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/robotiq_driver/include/robotiq_driver/default_serial_factory.hpp
+[32.547s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/robotiq_driver/include/robotiq_driver/driver.hpp
+[32.558s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/robotiq_driver/include/robotiq_driver/driver_exception.hpp
+[32.569s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/robotiq_driver/include/robotiq_driver/driver_factory.hpp
+[32.580s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/robotiq_driver/include/robotiq_driver/fake/fake_driver.hpp
+[32.592s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/robotiq_driver/include/robotiq_driver/hardware_interface.hpp
+[32.604s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/robotiq_driver/include/robotiq_driver/serial.hpp
+[32.618s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/robotiq_driver/include/robotiq_driver/serial_factory.hpp
+[32.630s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/robotiq_driver/include/robotiq_driver/visibility_control.hpp
+[32.641s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/robotiq_driver/share/ament_index/resource_index/package_run_dependencies/robotiq_driver
+[32.652s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/robotiq_driver/share/ament_index/resource_index/parent_prefix_path/robotiq_driver
+[32.663s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/robotiq_driver/share/robotiq_driver/environment/ament_prefix_path.sh
+[32.674s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/robotiq_driver/share/robotiq_driver/environment/ament_prefix_path.dsv
+[32.686s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/robotiq_driver/share/robotiq_driver/environment/path.sh
+[32.697s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/robotiq_driver/share/robotiq_driver/environment/path.dsv
+[32.709s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/robotiq_driver/share/robotiq_driver/local_setup.bash
+[32.719s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/robotiq_driver/share/robotiq_driver/local_setup.sh
+[32.730s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/robotiq_driver/share/robotiq_driver/local_setup.zsh
+[32.740s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/robotiq_driver/share/robotiq_driver/local_setup.dsv
+[32.751s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/robotiq_driver/share/robotiq_driver/package.dsv
+[32.762s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/robotiq_driver/share/ament_index/resource_index/packages/robotiq_driver
+[32.772s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/robotiq_driver/share/ament_index/resource_index/hardware_interface__pluginlib__plugin/robotiq_driver
+[32.783s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/robotiq_driver/share/robotiq_driver/cmake/ament_cmake_export_targets-extras.cmake
+[32.793s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/robotiq_driver/share/robotiq_driver/cmake/ament_cmake_export_dependencies-extras.cmake
+[32.804s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/robotiq_driver/share/robotiq_driver/cmake/ament_cmake_export_include_directories-extras.cmake
+[32.815s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/robotiq_driver/share/robotiq_driver/cmake/ament_cmake_export_libraries-extras.cmake
+[32.825s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/robotiq_driver/share/robotiq_driver/cmake/robotiq_driverConfig.cmake
+[32.834s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/robotiq_driver/share/robotiq_driver/cmake/robotiq_driverConfig-version.cmake
+[32.845s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/robotiq_driver/share/robotiq_driver/package.xml
+[32.856s] -- Installing: /home/kuan/Work_Space/ros_ur/install/robotiq_driver/lib/librobotiq_driver.so
+[32.857s] -- Set runtime path of "/home/kuan/Work_Space/ros_ur/install/robotiq_driver/lib/librobotiq_driver.so" to ""
+[32.858s] -- Installing: /home/kuan/Work_Space/ros_ur/install/robotiq_driver/share/robotiq_driver/cmake/robotiq_driver_targetsExport.cmake
+[32.858s] -- Installing: /home/kuan/Work_Space/ros_ur/install/robotiq_driver/share/robotiq_driver/cmake/robotiq_driver_targetsExport-noconfig.cmake
+[32.861s] Invoked command in '/home/kuan/Work_Space/ros_ur/build/robotiq_driver' returned '0': AMENT_PREFIX_PATH=/home/kuan/Work_Space/ros_ur/install/serial:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/kuan/Work_Space/ros_ur/install/serial:/home/kuan/Work_Space/ros_ur/install/ur3_moveit_config:/home/kuan/Work_Space/ros_ur/install/webots_ros2_control:/home/kuan/Work_Space/ros_ur/install/webots_ros2_driver:/home/kuan/Work_Space/ros_ur/install/webots_ros2_msgs:/home/kuan/Work_Space/ros_ur/install/ur_moveit_config:/home/kuan/Work_Space/ros_ur/install/ur_description:/home/kuan/Work_Space/ros_ur/install/robotiq_description:/home/kuan/rviz2_ws/install:/home/kuan/Work_Space/ros_ur/install/webots_ros2:/home/kuan/Work_Space/ros_ur/install/ur3_webots:/home/kuan/Work_Space/ros_ur/install/ur3_vision:/opt/ros/humble LD_LIBRARY_PATH=/home/kuan/Work_Space/ros_ur/install/serial/lib:${LD_LIBRARY_PATH} /usr/bin/cmake --install /home/kuan/Work_Space/ros_ur/build/robotiq_driver

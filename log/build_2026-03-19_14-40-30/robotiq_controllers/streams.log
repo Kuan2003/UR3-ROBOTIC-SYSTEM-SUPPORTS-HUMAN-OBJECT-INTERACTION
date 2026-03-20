@@ -1,0 +1,83 @@
+[0.041s] Invoking command in '/home/kuan/Work_Space/ros_ur/build/robotiq_controllers': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/kuan/Work_Space/ros_ur/install/webots_ros2:/home/kuan/Work_Space/ros_ur/install/ur3_webots:/home/kuan/Work_Space/ros_ur/install/ur3_vision:/opt/ros/humble /usr/bin/cmake /home/kuan/Work_Space/ros_ur/src/ros2_robotiq_gripper/robotiq_controllers -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/kuan/Work_Space/ros_ur/install/robotiq_controllers
+[0.181s] -- The C compiler identification is GNU 11.4.0
+[0.311s] -- The CXX compiler identification is GNU 11.4.0
+[0.320s] -- Detecting C compiler ABI info
+[0.442s] -- Detecting C compiler ABI info - done
+[0.449s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.450s] -- Detecting C compile features
+[0.450s] -- Detecting C compile features - done
+[0.453s] -- Detecting CXX compiler ABI info
+[0.598s] -- Detecting CXX compiler ABI info - done
+[0.605s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.605s] -- Detecting CXX compile features
+[0.606s] -- Detecting CXX compile features - done
+[0.609s] -- Found ament_cmake: 1.3.13 (/opt/ros/humble/share/ament_cmake/cmake)
+[1.578s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[1.921s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[2.008s] -- Found controller_interface: 2.53.1 (/opt/ros/humble/share/controller_interface/cmake)
+[2.211s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[2.230s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[2.281s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[2.324s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.385s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[3.287s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[3.301s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[3.495s] -- Found TinyXML2 via Config file: TinyXML2_DIR-NOTFOUND
+[3.794s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[3.814s] -- Found TinyXML2 via Config file: TinyXML2_DIR-NOTFOUND
+[3.882s] -- Found FastRTPS: /opt/ros/humble/include  
+[3.900s] -- Found TinyXML2 via Config file: TinyXML2_DIR-NOTFOUND
+[3.935s] -- Found TinyXML2 via Config file: TinyXML2_DIR-NOTFOUND
+[4.000s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[4.058s] -- Looking for pthread.h
+[4.372s] -- Looking for pthread.h - found
+[4.376s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[4.725s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[4.738s] -- Found Threads: TRUE  
+[5.021s] -- Found std_srvs: 4.9.1 (/opt/ros/humble/share/std_srvs/cmake)
+[5.083s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[5.465s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[5.466s] -- Configured cppcheck include dirs: /home/kuan/Work_Space/ros_ur/src/ros2_robotiq_gripper/robotiq_controllers/include
+[5.472s] -- Configured cppcheck exclude dirs and/or files: 
+[5.474s] -- Added test 'lint_cmake' to check CMake code style
+[5.495s] -- Configuring done
+[5.531s] -- Generating done
+[5.544s] -- Build files have been written to: /home/kuan/Work_Space/ros_ur/build/robotiq_controllers
+[5.615s] Invoked command in '/home/kuan/Work_Space/ros_ur/build/robotiq_controllers' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/kuan/Work_Space/ros_ur/install/webots_ros2:/home/kuan/Work_Space/ros_ur/install/ur3_webots:/home/kuan/Work_Space/ros_ur/install/ur3_vision:/opt/ros/humble /usr/bin/cmake /home/kuan/Work_Space/ros_ur/src/ros2_robotiq_gripper/robotiq_controllers -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/kuan/Work_Space/ros_ur/install/robotiq_controllers
+[5.618s] Invoking command in '/home/kuan/Work_Space/ros_ur/build/robotiq_controllers': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/kuan/Work_Space/ros_ur/install/webots_ros2:/home/kuan/Work_Space/ros_ur/install/ur3_webots:/home/kuan/Work_Space/ros_ur/install/ur3_vision:/opt/ros/humble /usr/bin/cmake --build /home/kuan/Work_Space/ros_ur/build/robotiq_controllers -- -j16 -l16
+[5.857s] [ 50%] [32mBuilding CXX object CMakeFiles/robotiq_controllers.dir/src/robotiq_activation_controller.cpp.o[0m
+[19.164s] [100%] [32m[1mLinking CXX shared library librobotiq_controllers.so[0m
+[20.484s] [100%] Built target robotiq_controllers
+[20.577s] Invoked command in '/home/kuan/Work_Space/ros_ur/build/robotiq_controllers' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/kuan/Work_Space/ros_ur/install/webots_ros2:/home/kuan/Work_Space/ros_ur/install/ur3_webots:/home/kuan/Work_Space/ros_ur/install/ur3_vision:/opt/ros/humble /usr/bin/cmake --build /home/kuan/Work_Space/ros_ur/build/robotiq_controllers -- -j16 -l16
+[20.577s] Invoking command in '/home/kuan/Work_Space/ros_ur/build/robotiq_controllers': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/kuan/Work_Space/ros_ur/install/webots_ros2:/home/kuan/Work_Space/ros_ur/install/ur3_webots:/home/kuan/Work_Space/ros_ur/install/ur3_vision:/opt/ros/humble /usr/bin/cmake --install /home/kuan/Work_Space/ros_ur/build/robotiq_controllers
+[20.612s] -- Install configuration: ""
+[20.614s] -- Execute custom install script
+[20.622s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/robotiq_controllers/share/robotiq_controllers//controller_plugins.xml
+[20.666s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/robotiq_controllers/include/robotiq_controllers/robotiq_activation_controller.hpp
+[20.707s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/robotiq_controllers/share/robotiq_controllers/environment/library_path.sh
+[20.751s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/robotiq_controllers/share/robotiq_controllers/environment/library_path.dsv
+[20.795s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/robotiq_controllers/share/ament_index/resource_index/package_run_dependencies/robotiq_controllers
+[20.834s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/robotiq_controllers/share/ament_index/resource_index/parent_prefix_path/robotiq_controllers
+[20.874s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/robotiq_controllers/share/robotiq_controllers/environment/ament_prefix_path.sh
+[20.895s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/robotiq_controllers/share/robotiq_controllers/environment/ament_prefix_path.dsv
+[20.936s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/robotiq_controllers/share/robotiq_controllers/environment/path.sh
+[20.970s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/robotiq_controllers/share/robotiq_controllers/environment/path.dsv
+[21.008s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/robotiq_controllers/share/robotiq_controllers/local_setup.bash
+[21.043s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/robotiq_controllers/share/robotiq_controllers/local_setup.sh
+[21.065s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/robotiq_controllers/share/robotiq_controllers/local_setup.zsh
+[21.092s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/robotiq_controllers/share/robotiq_controllers/local_setup.dsv
+[21.136s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/robotiq_controllers/share/robotiq_controllers/package.dsv
+[21.202s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/robotiq_controllers/share/ament_index/resource_index/packages/robotiq_controllers
+[21.229s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/robotiq_controllers/share/ament_index/resource_index/controller_interface__pluginlib__plugin/robotiq_controllers
+[21.311s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/robotiq_controllers/share/robotiq_controllers/cmake/ament_cmake_export_include_directories-extras.cmake
+[21.393s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/robotiq_controllers/share/robotiq_controllers/cmake/ament_cmake_export_libraries-extras.cmake
+[21.475s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/robotiq_controllers/share/robotiq_controllers/cmake/ament_cmake_export_targets-extras.cmake
+[21.527s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/robotiq_controllers/share/robotiq_controllers/cmake/ament_cmake_export_dependencies-extras.cmake
+[21.567s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/robotiq_controllers/share/robotiq_controllers/cmake/robotiq_controllersConfig.cmake
+[21.601s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/robotiq_controllers/share/robotiq_controllers/cmake/robotiq_controllersConfig-version.cmake
+[21.642s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/robotiq_controllers/share/robotiq_controllers/package.xml
+[21.686s] -- Installing: /home/kuan/Work_Space/ros_ur/install/robotiq_controllers/lib/librobotiq_controllers.so
+[21.688s] -- Set runtime path of "/home/kuan/Work_Space/ros_ur/install/robotiq_controllers/lib/librobotiq_controllers.so" to ""
+[21.688s] -- Installing: /home/kuan/Work_Space/ros_ur/install/robotiq_controllers/share/robotiq_controllers/cmake/export_robotiq_controllersExport.cmake
+[21.697s] -- Installing: /home/kuan/Work_Space/ros_ur/install/robotiq_controllers/share/robotiq_controllers/cmake/export_robotiq_controllersExport-noconfig.cmake
+[21.719s] Invoked command in '/home/kuan/Work_Space/ros_ur/build/robotiq_controllers' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/kuan/Work_Space/ros_ur/install/webots_ros2:/home/kuan/Work_Space/ros_ur/install/ur3_webots:/home/kuan/Work_Space/ros_ur/install/ur3_vision:/opt/ros/humble /usr/bin/cmake --install /home/kuan/Work_Space/ros_ur/build/robotiq_controllers

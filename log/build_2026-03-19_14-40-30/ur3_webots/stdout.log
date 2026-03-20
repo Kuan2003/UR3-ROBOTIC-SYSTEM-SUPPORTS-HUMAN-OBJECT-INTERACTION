@@ -1,0 +1,33 @@
+running develop
+running egg_info
+creating ur3_webots.egg-info
+writing ur3_webots.egg-info/PKG-INFO
+writing dependency_links to ur3_webots.egg-info/dependency_links.txt
+writing entry points to ur3_webots.egg-info/entry_points.txt
+writing requirements to ur3_webots.egg-info/requires.txt
+writing top-level names to ur3_webots.egg-info/top_level.txt
+writing manifest file 'ur3_webots.egg-info/SOURCES.txt'
+reading manifest file 'ur3_webots.egg-info/SOURCES.txt'
+writing manifest file 'ur3_webots.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/kuan/Work_Space/ros_ur/install/ur3_webots/lib/python3.10/site-packages/ur3-webots.egg-link (link to .)
+Installing ur3e_controller script to /home/kuan/Work_Space/ros_ur/install/ur3_webots/lib/ur3_webots
+
+Installed /home/kuan/Work_Space/ros_ur/build/ur3_webots
+running symlink_data
+creating /home/kuan/Work_Space/ros_ur/install/ur3_webots/share/ament_index/resource_index/packages
+symbolically linking /home/kuan/Work_Space/ros_ur/build/ur3_webots/resource/ur3_webots -> /home/kuan/Work_Space/ros_ur/install/ur3_webots/share/ament_index/resource_index/packages
+symbolically linking /home/kuan/Work_Space/ros_ur/build/ur3_webots/package.xml -> /home/kuan/Work_Space/ros_ur/install/ur3_webots/share/ur3_webots
+symbolically linking /home/kuan/Work_Space/ros_ur/build/ur3_webots/README.md -> /home/kuan/Work_Space/ros_ur/install/ur3_webots/share/ur3_webots
+creating /home/kuan/Work_Space/ros_ur/install/ur3_webots/share/ur3_webots/launch
+symbolically linking /home/kuan/Work_Space/ros_ur/build/ur3_webots/launch/robot_launch.py -> /home/kuan/Work_Space/ros_ur/install/ur3_webots/share/ur3_webots/launch
+symbolically linking /home/kuan/Work_Space/ros_ur/build/ur3_webots/launch/sim_ur3_robotiq.launch.py -> /home/kuan/Work_Space/ros_ur/install/ur3_webots/share/ur3_webots/launch
+creating /home/kuan/Work_Space/ros_ur/install/ur3_webots/share/ur3_webots/config
+symbolically linking /home/kuan/Work_Space/ros_ur/build/ur3_webots/config/ur3e_controller.yaml -> /home/kuan/Work_Space/ros_ur/install/ur3_webots/share/ur3_webots/config
+creating /home/kuan/Work_Space/ros_ur/install/ur3_webots/share/ur3_webots/srdf
+creating /home/kuan/Work_Space/ros_ur/install/ur3_webots/share/ur3_webots/urdf
+symbolically linking /home/kuan/Work_Space/ros_ur/build/ur3_webots/urdf/ur3_robotiq_moveit.urdf -> /home/kuan/Work_Space/ros_ur/install/ur3_webots/share/ur3_webots/urdf
+symbolically linking /home/kuan/Work_Space/ros_ur/build/ur3_webots/urdf/ur3_robotiq_webots.urdf.xacro -> /home/kuan/Work_Space/ros_ur/install/ur3_webots/share/ur3_webots/urdf
+symbolically linking /home/kuan/Work_Space/ros_ur/build/ur3_webots/urdf/ur3_robotiq_moveit.urdf.xacro -> /home/kuan/Work_Space/ros_ur/install/ur3_webots/share/ur3_webots/urdf
+creating /home/kuan/Work_Space/ros_ur/install/ur3_webots/share/ur3_webots/worlds
+symbolically linking /home/kuan/Work_Space/ros_ur/build/ur3_webots/worlds/ur3e_sim.wbt -> /home/kuan/Work_Space/ros_ur/install/ur3_webots/share/ur3_webots/worlds

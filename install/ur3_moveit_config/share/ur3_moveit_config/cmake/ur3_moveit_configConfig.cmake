@@ -1,0 +1,1 @@
+/home/kuan/Work_Space/ros_ur/build/ur3_moveit_config/ament_cmake_core/ur3_moveit_configConfig.cmake

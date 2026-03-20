@@ -1,0 +1,22 @@
+[2.403s] Invoking command in '/home/kuan/Work_Space/ros_ur/build/ur3_vision': PYTHONPATH=/home/kuan/Work_Space/ros_ur/build/ur3_vision/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/kuan/Work_Space/ros_ur/install/ur3_vision/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/kuan/Work_Space/ros_ur/build/ur3_vision/build --no-deps symlink_data
+[3.076s] running develop
+[4.253s] running egg_info
+[4.299s] creating ur3_vision.egg-info
+[4.301s] writing ur3_vision.egg-info/PKG-INFO
+[4.303s] writing dependency_links to ur3_vision.egg-info/dependency_links.txt
+[4.305s] writing entry points to ur3_vision.egg-info/entry_points.txt
+[4.307s] writing requirements to ur3_vision.egg-info/requires.txt
+[4.308s] writing top-level names to ur3_vision.egg-info/top_level.txt
+[4.309s] writing manifest file 'ur3_vision.egg-info/SOURCES.txt'
+[4.445s] reading manifest file 'ur3_vision.egg-info/SOURCES.txt'
+[4.448s] writing manifest file 'ur3_vision.egg-info/SOURCES.txt'
+[4.495s] running build_ext
+[4.495s] Creating /home/kuan/Work_Space/ros_ur/install/ur3_vision/lib/python3.10/site-packages/ur3-vision.egg-link (link to .)
+[4.496s] Installing vision_interface script to /home/kuan/Work_Space/ros_ur/install/ur3_vision/lib/ur3_vision
+[4.496s] 
+[4.496s] Installed /home/kuan/Work_Space/ros_ur/build/ur3_vision
+[4.496s] running symlink_data
+[4.500s] creating /home/kuan/Work_Space/ros_ur/install/ur3_vision/share/ament_index/resource_index/packages
+[4.500s] symbolically linking /home/kuan/Work_Space/ros_ur/build/ur3_vision/resource/ur3_vision -> /home/kuan/Work_Space/ros_ur/install/ur3_vision/share/ament_index/resource_index/packages
+[4.500s] symbolically linking /home/kuan/Work_Space/ros_ur/build/ur3_vision/package.xml -> /home/kuan/Work_Space/ros_ur/install/ur3_vision/share/ur3_vision
+[4.685s] Invoked command in '/home/kuan/Work_Space/ros_ur/build/ur3_vision' returned '0': PYTHONPATH=/home/kuan/Work_Space/ros_ur/build/ur3_vision/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/kuan/Work_Space/ros_ur/install/ur3_vision/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/kuan/Work_Space/ros_ur/build/ur3_vision/build --no-deps symlink_data

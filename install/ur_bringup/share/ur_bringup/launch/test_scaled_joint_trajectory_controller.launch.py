@@ -1,0 +1,1 @@
+/home/kuan/Work_Space/ros_ur/src/Universal_Robots_ROS2_Driver/ur_bringup/launch/test_scaled_joint_trajectory_controller.launch.py

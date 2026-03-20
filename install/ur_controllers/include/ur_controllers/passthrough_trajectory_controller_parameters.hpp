@@ -1,0 +1,1 @@
+/home/kuan/Work_Space/ros_ur/build/ur_controllers/include/ur_controllers/passthrough_trajectory_controller_parameters.hpp

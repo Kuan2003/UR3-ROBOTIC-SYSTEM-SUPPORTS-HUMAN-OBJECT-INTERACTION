@@ -1,0 +1,45 @@
+/home/kuan/.local/lib/python3.10/site-packages/setuptools/_distutils/dist.py:289: UserWarning: Unknown distribution option: 'tests_require'
+  warnings.warn(msg)
+running develop
+Removing /home/kuan/Work_Space/ros_ur/install/ur3_webots/lib/python3.10/site-packages/ur3-webots.egg-link (link to .)
+/home/kuan/.local/lib/python3.10/site-packages/setuptools/_distutils/dist.py:289: UserWarning: Unknown distribution option: 'tests_require'
+  warnings.warn(msg)
+running egg_info
+writing ../../build/ur3_webots/ur3_webots.egg-info/PKG-INFO
+writing dependency_links to ../../build/ur3_webots/ur3_webots.egg-info/dependency_links.txt
+writing entry points to ../../build/ur3_webots/ur3_webots.egg-info/entry_points.txt
+writing requirements to ../../build/ur3_webots/ur3_webots.egg-info/requires.txt
+writing top-level names to ../../build/ur3_webots/ur3_webots.egg-info/top_level.txt
+reading manifest file '../../build/ur3_webots/ur3_webots.egg-info/SOURCES.txt'
+writing manifest file '../../build/ur3_webots/ur3_webots.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/kuan/Work_Space/ros_ur/build/ur3_webots/build/lib/ur3_webots
+copying ur3_webots/__init__.py -> /home/kuan/Work_Space/ros_ur/build/ur3_webots/build/lib/ur3_webots
+copying ur3_webots/follow_joint_trajectory_client.py -> /home/kuan/Work_Space/ros_ur/build/ur3_webots/build/lib/ur3_webots
+copying ur3_webots/ur3e_controller.py -> /home/kuan/Work_Space/ros_ur/build/ur3_webots/build/lib/ur3_webots
+running install
+running install_lib
+creating /home/kuan/Work_Space/ros_ur/install/ur3_webots/lib/python3.10/site-packages/ur3_webots
+copying /home/kuan/Work_Space/ros_ur/build/ur3_webots/build/lib/ur3_webots/__init__.py -> /home/kuan/Work_Space/ros_ur/install/ur3_webots/lib/python3.10/site-packages/ur3_webots
+copying /home/kuan/Work_Space/ros_ur/build/ur3_webots/build/lib/ur3_webots/follow_joint_trajectory_client.py -> /home/kuan/Work_Space/ros_ur/install/ur3_webots/lib/python3.10/site-packages/ur3_webots
+copying /home/kuan/Work_Space/ros_ur/build/ur3_webots/build/lib/ur3_webots/ur3e_controller.py -> /home/kuan/Work_Space/ros_ur/install/ur3_webots/lib/python3.10/site-packages/ur3_webots
+byte-compiling /home/kuan/Work_Space/ros_ur/install/ur3_webots/lib/python3.10/site-packages/ur3_webots/__init__.py to __init__.cpython-310.pyc
+byte-compiling /home/kuan/Work_Space/ros_ur/install/ur3_webots/lib/python3.10/site-packages/ur3_webots/follow_joint_trajectory_client.py to follow_joint_trajectory_client.cpython-310.pyc
+byte-compiling /home/kuan/Work_Space/ros_ur/install/ur3_webots/lib/python3.10/site-packages/ur3_webots/ur3e_controller.py to ur3e_controller.cpython-310.pyc
+running install_data
+copying resource/ur3_webots -> /home/kuan/Work_Space/ros_ur/install/ur3_webots/share/ament_index/resource_index/packages
+copying package.xml -> /home/kuan/Work_Space/ros_ur/install/ur3_webots/share/ur3_webots
+copying README.md -> /home/kuan/Work_Space/ros_ur/install/ur3_webots/share/ur3_webots
+copying launch/robot_launch.py -> /home/kuan/Work_Space/ros_ur/install/ur3_webots/share/ur3_webots/launch
+copying launch/sim_ur3_robotiq.launch.py -> /home/kuan/Work_Space/ros_ur/install/ur3_webots/share/ur3_webots/launch
+copying config/ur3e_controller.yaml -> /home/kuan/Work_Space/ros_ur/install/ur3_webots/share/ur3_webots/config
+copying urdf/ur3_robotiq_moveit.urdf -> /home/kuan/Work_Space/ros_ur/install/ur3_webots/share/ur3_webots/urdf
+copying urdf/ur3_robotiq_webots.urdf.xacro -> /home/kuan/Work_Space/ros_ur/install/ur3_webots/share/ur3_webots/urdf
+copying urdf/ur3_robotiq_moveit.urdf.xacro -> /home/kuan/Work_Space/ros_ur/install/ur3_webots/share/ur3_webots/urdf
+copying worlds/ur3e_sim.wbt -> /home/kuan/Work_Space/ros_ur/install/ur3_webots/share/ur3_webots/worlds
+running install_egg_info
+Copying ../../build/ur3_webots/ur3_webots.egg-info to /home/kuan/Work_Space/ros_ur/install/ur3_webots/lib/python3.10/site-packages/ur3_webots-0.0.0-py3.10.egg-info
+running install_scripts
+Installing ur3e_controller script to /home/kuan/Work_Space/ros_ur/install/ur3_webots/lib/ur3_webots
+writing list of installed files to '/home/kuan/Work_Space/ros_ur/build/ur3_webots/install.log'

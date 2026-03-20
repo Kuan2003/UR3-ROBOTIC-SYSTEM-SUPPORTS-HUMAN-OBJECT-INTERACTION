@@ -1,0 +1,20 @@
+{
+  "package_name": "ur_msgs",
+  "non_idl_tuples": [
+    "/home/kuan/Work_Space/ros_ur/src/ur_msgs:msg/Analog.msg",
+    "/home/kuan/Work_Space/ros_ur/src/ur_msgs:msg/Digital.msg",
+    "/home/kuan/Work_Space/ros_ur/src/ur_msgs:msg/IOStates.msg",
+    "/home/kuan/Work_Space/ros_ur/src/ur_msgs:msg/RobotStateRTMsg.msg",
+    "/home/kuan/Work_Space/ros_ur/src/ur_msgs:msg/MasterboardDataMsg.msg",
+    "/home/kuan/Work_Space/ros_ur/src/ur_msgs:msg/RobotModeDataMsg.msg",
+    "/home/kuan/Work_Space/ros_ur/src/ur_msgs:msg/ToolDataMsg.msg",
+    "/home/kuan/Work_Space/ros_ur/src/ur_msgs:srv/SetAnalogOutput.srv",
+    "/home/kuan/Work_Space/ros_ur/src/ur_msgs:srv/SetPayload.srv",
+    "/home/kuan/Work_Space/ros_ur/src/ur_msgs:srv/SetSpeedSliderFraction.srv",
+    "/home/kuan/Work_Space/ros_ur/src/ur_msgs:srv/SetIO.srv",
+    "/home/kuan/Work_Space/ros_ur/src/ur_msgs:srv/GetRobotSoftwareVersion.srv",
+    "/home/kuan/Work_Space/ros_ur/src/ur_msgs:srv/SetForceMode.srv",
+    "/home/kuan/Work_Space/ros_ur/src/ur_msgs:action/ToolContact.action",
+    "/home/kuan/Work_Space/ros_ur/src/ur_msgs:action/FollowJointTrajectoryUntil.action"
+  ]
+}

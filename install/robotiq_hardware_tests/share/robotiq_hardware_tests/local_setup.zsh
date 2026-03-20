@@ -1,0 +1,1 @@
+/home/kuan/Work_Space/ros_ur/build/robotiq_hardware_tests/ament_cmake_environment_hooks/local_setup.zsh

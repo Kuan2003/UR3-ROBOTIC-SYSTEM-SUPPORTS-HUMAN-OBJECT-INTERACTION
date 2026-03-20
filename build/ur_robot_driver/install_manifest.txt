@@ -1,0 +1,5 @@
+/home/kuan/Work_Space/ros_ur/install/ur_robot_driver/share/ur_robot_driver/resources/externalcontrol-1.0.5.urcap
+/home/kuan/Work_Space/ros_ur/install/ur_robot_driver/share/ur_robot_driver/resources/ros_control.urscript
+/home/kuan/Work_Space/ros_ur/install/ur_robot_driver/share/ur_robot_driver/resources/rtde_input_recipe.txt
+/home/kuan/Work_Space/ros_ur/install/ur_robot_driver/share/ur_robot_driver/resources/rs485-1.0.urcap
+/home/kuan/Work_Space/ros_ur/install/ur_robot_driver/share/ur_robot_driver/resources/rtde_output_recipe.txt

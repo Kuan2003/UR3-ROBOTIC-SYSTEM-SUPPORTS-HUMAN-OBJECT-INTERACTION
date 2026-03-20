@@ -1,0 +1,17 @@
+{
+  "package_name": "webots_ros2_msgs",
+  "non_idl_tuples": [
+    "/home/kuan/Work_Space/ros_ur/src/webots_ros2/webots_ros2_msgs:msg/BoolStamped.msg",
+    "/home/kuan/Work_Space/ros_ur/src/webots_ros2/webots_ros2_msgs:msg/FloatStamped.msg",
+    "/home/kuan/Work_Space/ros_ur/src/webots_ros2/webots_ros2_msgs:msg/StringStamped.msg",
+    "/home/kuan/Work_Space/ros_ur/src/webots_ros2/webots_ros2_msgs:msg/CameraRecognitionObject.msg",
+    "/home/kuan/Work_Space/ros_ur/src/webots_ros2/webots_ros2_msgs:msg/CameraRecognitionObjects.msg",
+    "/home/kuan/Work_Space/ros_ur/src/webots_ros2/webots_ros2_msgs:msg/UrdfRobot.msg",
+    "/home/kuan/Work_Space/ros_ur/src/webots_ros2/webots_ros2_msgs:msg/PenInkProperties.msg",
+    "/home/kuan/Work_Space/ros_ur/src/webots_ros2/webots_ros2_msgs:srv/EmitterSendString.srv",
+    "/home/kuan/Work_Space/ros_ur/src/webots_ros2/webots_ros2_msgs:srv/GetBool.srv",
+    "/home/kuan/Work_Space/ros_ur/src/webots_ros2/webots_ros2_msgs:srv/SetString.srv",
+    "/home/kuan/Work_Space/ros_ur/src/webots_ros2/webots_ros2_msgs:srv/SpawnNodeFromString.srv",
+    "/home/kuan/Work_Space/ros_ur/src/webots_ros2/webots_ros2_msgs:srv/SpawnUrdfRobot.srv"
+  ]
+}

@@ -1,0 +1,35 @@
+[1.212s] Invoking command in '/home/kuan/Work_Space/ros_ur/build/webots_ros2': AMENT_PREFIX_PATH=/home/kuan/Work_Space/ros_ur/install/webots_ros2_control:/home/kuan/Work_Space/ros_ur/install/webots_ros2_driver:/home/kuan/Work_Space/ros_ur/install/webots_ros2_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/kuan/Work_Space/ros_ur/install/webots_ros2_control:/home/kuan/Work_Space/ros_ur/install/webots_ros2_driver:/home/kuan/Work_Space/ros_ur/install/webots_ros2_msgs:/home/kuan/Work_Space/ros_ur/install/ur3_moveit_config:/home/kuan/Work_Space/ros_ur/install/ur_moveit_config:/home/kuan/Work_Space/ros_ur/install/ur_description:/home/kuan/Work_Space/ros_ur/install/robotiq_description:/home/kuan/rviz2_ws/install PYTHONPATH=/home/kuan/Work_Space/ros_ur/build/webots_ros2/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/kuan/Work_Space/ros_ur/install/webots_ros2/lib/python3.10/site-packages:/home/kuan/Work_Space/ros_ur/install/webots_ros2_driver/local/lib/python3.10/dist-packages:/home/kuan/Work_Space/ros_ur/install/webots_ros2_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/kuan/Work_Space/ros_ur/build/webots_ros2/build --no-deps symlink_data
+[1.358s] /home/kuan/.local/lib/python3.10/site-packages/setuptools/_distutils/dist.py:289: UserWarning: Unknown distribution option: 'tests_require'
+[1.358s]   warnings.warn(msg)
+[1.394s] /home/kuan/.local/lib/python3.10/site-packages/setuptools/dist.py:759: SetuptoolsDeprecationWarning: License classifiers are deprecated.
+[1.394s] !!
+[1.394s] 
+[1.394s]         ********************************************************************************
+[1.394s]         Please consider removing the following classifiers in favor of a SPDX license expression:
+[1.395s] 
+[1.395s]         License :: OSI Approved :: Apache Software License
+[1.395s] 
+[1.395s]         See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+[1.395s]         ********************************************************************************
+[1.395s] 
+[1.395s] !!
+[1.395s]   self._finalize_license_expression()
+[1.541s] running develop
+[1.775s] running egg_info
+[1.793s] creating webots_ros2.egg-info
+[1.793s] writing webots_ros2.egg-info/PKG-INFO
+[1.793s] writing dependency_links to webots_ros2.egg-info/dependency_links.txt
+[1.793s] writing requirements to webots_ros2.egg-info/requires.txt
+[1.794s] writing top-level names to webots_ros2.egg-info/top_level.txt
+[1.794s] writing manifest file 'webots_ros2.egg-info/SOURCES.txt'
+[1.838s] reading manifest file 'webots_ros2.egg-info/SOURCES.txt'
+[1.839s] writing manifest file 'webots_ros2.egg-info/SOURCES.txt'
+[1.856s] running build_ext
+[1.857s] Creating /home/kuan/Work_Space/ros_ur/install/webots_ros2/lib/python3.10/site-packages/webots-ros2.egg-link (link to .)
+[1.857s] 
+[1.857s] Installed /home/kuan/Work_Space/ros_ur/build/webots_ros2
+[1.857s] running symlink_data
+[1.857s] symbolically linking /home/kuan/Work_Space/ros_ur/build/webots_ros2/package.xml -> /home/kuan/Work_Space/ros_ur/install/webots_ros2/share/webots_ros2
+[1.857s] creating /home/kuan/Work_Space/ros_ur/install/webots_ros2/share/ament_index/resource_index/packages
+[1.858s] symbolically linking /home/kuan/Work_Space/ros_ur/build/webots_ros2/resource/webots_ros2 -> /home/kuan/Work_Space/ros_ur/install/webots_ros2/share/ament_index/resource_index/packages
+[1.903s] Invoked command in '/home/kuan/Work_Space/ros_ur/build/webots_ros2' returned '0': AMENT_PREFIX_PATH=/home/kuan/Work_Space/ros_ur/install/webots_ros2_control:/home/kuan/Work_Space/ros_ur/install/webots_ros2_driver:/home/kuan/Work_Space/ros_ur/install/webots_ros2_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/kuan/Work_Space/ros_ur/install/webots_ros2_control:/home/kuan/Work_Space/ros_ur/install/webots_ros2_driver:/home/kuan/Work_Space/ros_ur/install/webots_ros2_msgs:/home/kuan/Work_Space/ros_ur/install/ur3_moveit_config:/home/kuan/Work_Space/ros_ur/install/ur_moveit_config:/home/kuan/Work_Space/ros_ur/install/ur_description:/home/kuan/Work_Space/ros_ur/install/robotiq_description:/home/kuan/rviz2_ws/install PYTHONPATH=/home/kuan/Work_Space/ros_ur/build/webots_ros2/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/kuan/Work_Space/ros_ur/install/webots_ros2/lib/python3.10/site-packages:/home/kuan/Work_Space/ros_ur/install/webots_ros2_driver/local/lib/python3.10/dist-packages:/home/kuan/Work_Space/ros_ur/install/webots_ros2_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/kuan/Work_Space/ros_ur/build/webots_ros2/build --no-deps symlink_data

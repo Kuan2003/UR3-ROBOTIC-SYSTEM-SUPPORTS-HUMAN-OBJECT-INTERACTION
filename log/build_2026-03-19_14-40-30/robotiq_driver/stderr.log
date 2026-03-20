@@ -1,0 +1,17 @@
+In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+                 from [01m[K/home/kuan/Work_Space/ros_ur/src/ros2_robotiq_gripper/robotiq_driver/include/robotiq_driver/hardware_interface.hpp:48[m[K,
+                 from [01m[K/home/kuan/Work_Space/ros_ur/src/ros2_robotiq_gripper/robotiq_driver/src/hardware_interface.cpp:36[m[K:
+[01m[K/home/kuan/Work_Space/ros_ur/src/ros2_robotiq_gripper/robotiq_driver/src/hardware_interface.cpp:[m[K In member function ‘[01m[Kvirtual hardware_interface::CallbackReturn robotiq_driver::RobotiqGripperHardwareInterface::on_init(const hardware_interface::HardwareInfo&)[m[K’:
+[01m[K/home/kuan/Work_Space/ros_ur/src/ros2_robotiq_gripper/robotiq_driver/src/hardware_interface.cpp:108:27:[m[K [01;35m[Kwarning: [m[Ktoo many arguments for format [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wformat-extra-args-Wformat-extra-args]8;;[m[K]
+  108 |     RCLCPP_FATAL(kLogger, [01;35m[K"Joint '%s' has does not have expected '%s' interface."[m[K, joint.name.c_str(),
+      |                           [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K

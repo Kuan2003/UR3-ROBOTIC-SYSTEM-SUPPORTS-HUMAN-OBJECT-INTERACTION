@@ -1,0 +1,204 @@
+[0.056s] Invoking command in '/home/kuan/Work_Space/ros_ur/build/ur_controllers': AMENT_PREFIX_PATH=/home/kuan/Work_Space/ros_ur/install/ur_msgs:/home/kuan/Work_Space/ros_ur/install/ur_dashboard_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/kuan/Work_Space/ros_ur/install/ur_msgs:/home/kuan/Work_Space/ros_ur/install/ur_dashboard_msgs:/home/kuan/Work_Space/ros_ur/install/ur3_moveit_config:/home/kuan/Work_Space/ros_ur/install/webots_ros2_control:/home/kuan/Work_Space/ros_ur/install/webots_ros2_driver:/home/kuan/Work_Space/ros_ur/install/webots_ros2_msgs:/home/kuan/Work_Space/ros_ur/install/ur_moveit_config:/home/kuan/Work_Space/ros_ur/install/ur_description:/home/kuan/Work_Space/ros_ur/install/robotiq_description:/home/kuan/rviz2_ws/install:/home/kuan/Work_Space/ros_ur/install/webots_ros2:/home/kuan/Work_Space/ros_ur/install/ur3_webots:/home/kuan/Work_Space/ros_ur/install/ur3_vision:/opt/ros/humble LD_LIBRARY_PATH=/home/kuan/Work_Space/ros_ur/install/ur_msgs/lib:/home/kuan/Work_Space/ros_ur/install/ur_dashboard_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/kuan/Work_Space/ros_ur/install/ur_msgs/local/lib/python3.10/dist-packages:/home/kuan/Work_Space/ros_ur/install/ur_dashboard_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/kuan/Work_Space/ros_ur/src/Universal_Robots_ROS2_Driver/ur_controllers -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/kuan/Work_Space/ros_ur/install/ur_controllers
+[0.279s] -- The C compiler identification is GNU 11.4.0
+[0.486s] -- The CXX compiler identification is GNU 11.4.0
+[0.516s] -- Detecting C compiler ABI info
+[0.849s] -- Detecting C compiler ABI info - done
+[0.864s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.865s] -- Detecting C compile features
+[0.867s] -- Detecting C compile features - done
+[0.874s] -- Detecting CXX compiler ABI info
+[1.066s] -- Detecting CXX compiler ABI info - done
+[1.080s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.081s] -- Detecting CXX compile features
+[1.084s] -- Detecting CXX compile features - done
+[1.094s] -- Found ament_cmake: 1.3.13 (/opt/ros/humble/share/ament_cmake/cmake)
+[2.391s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[2.578s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[2.718s] -- Found angles: 1.15.0 (/opt/ros/humble/share/angles/cmake)
+[2.736s] -- Found controller_interface: 2.53.1 (/opt/ros/humble/share/controller_interface/cmake)
+[2.930s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[2.957s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[2.995s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[3.049s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[3.117s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[3.772s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[3.785s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[3.910s] -- Found TinyXML2 via Config file: TinyXML2_DIR-NOTFOUND
+[4.163s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[4.176s] -- Found TinyXML2 via Config file: TinyXML2_DIR-NOTFOUND
+[4.249s] -- Found FastRTPS: /opt/ros/humble/include  
+[4.261s] -- Found TinyXML2 via Config file: TinyXML2_DIR-NOTFOUND
+[4.300s] -- Found TinyXML2 via Config file: TinyXML2_DIR-NOTFOUND
+[4.351s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[4.392s] -- Looking for pthread.h
+[4.754s] -- Looking for pthread.h - found
+[4.754s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[5.113s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[5.119s] -- Found Threads: TRUE  
+[5.343s] -- Found joint_trajectory_controller: 2.52.0 (/opt/ros/humble/share/joint_trajectory_controller/cmake)
+[5.697s] -- Found std_srvs: 4.9.1 (/opt/ros/humble/share/std_srvs/cmake)
+[5.748s] -- Found tf2_geometry_msgs: 0.25.19 (/opt/ros/humble/share/tf2_geometry_msgs/cmake)
+[5.794s] -- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)
+[5.797s] -- Found Eigen3: TRUE (found version "3.4.0") 
+[5.797s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[5.975s] -- Found ur_dashboard_msgs: 2.12.0 (/home/kuan/Work_Space/ros_ur/install/ur_dashboard_msgs/share/ur_dashboard_msgs/cmake)
+[6.035s] -- Found ur_msgs: 2.3.0 (/home/kuan/Work_Space/ros_ur/install/ur_msgs/share/ur_msgs/cmake)
+[6.159s] -- Found ament_cmake_gmock: 1.3.13 (/opt/ros/humble/share/ament_cmake_gmock/cmake)
+[6.165s] -- Found controller_manager: 2.53.1 (/opt/ros/humble/share/controller_manager/cmake)
+[6.213s] -- Found ros2_control_test_assets: 2.53.1 (/opt/ros/humble/share/ros2_control_test_assets/cmake)
+[6.222s] -- Found gmock sources under '/opt/ros/humble/src/gmock_vendor': C++ tests using 'Google Mock' will be built
+[6.233s] -- Found ament_cmake_gtest: 1.3.13 (/opt/ros/humble/share/ament_cmake_gtest/cmake)
+[6.237s] -- Found gtest sources under '/opt/ros/humble/src/gtest_vendor': C++ tests using 'Google Test' will be built
+[6.448s] -- Configuring done
+[6.562s] -- Generating done
+[6.597s] -- Build files have been written to: /home/kuan/Work_Space/ros_ur/build/ur_controllers
+[6.644s] Invoked command in '/home/kuan/Work_Space/ros_ur/build/ur_controllers' returned '0': AMENT_PREFIX_PATH=/home/kuan/Work_Space/ros_ur/install/ur_msgs:/home/kuan/Work_Space/ros_ur/install/ur_dashboard_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/kuan/Work_Space/ros_ur/install/ur_msgs:/home/kuan/Work_Space/ros_ur/install/ur_dashboard_msgs:/home/kuan/Work_Space/ros_ur/install/ur3_moveit_config:/home/kuan/Work_Space/ros_ur/install/webots_ros2_control:/home/kuan/Work_Space/ros_ur/install/webots_ros2_driver:/home/kuan/Work_Space/ros_ur/install/webots_ros2_msgs:/home/kuan/Work_Space/ros_ur/install/ur_moveit_config:/home/kuan/Work_Space/ros_ur/install/ur_description:/home/kuan/Work_Space/ros_ur/install/robotiq_description:/home/kuan/rviz2_ws/install:/home/kuan/Work_Space/ros_ur/install/webots_ros2:/home/kuan/Work_Space/ros_ur/install/ur3_webots:/home/kuan/Work_Space/ros_ur/install/ur3_vision:/opt/ros/humble LD_LIBRARY_PATH=/home/kuan/Work_Space/ros_ur/install/ur_msgs/lib:/home/kuan/Work_Space/ros_ur/install/ur_dashboard_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/kuan/Work_Space/ros_ur/install/ur_msgs/local/lib/python3.10/dist-packages:/home/kuan/Work_Space/ros_ur/install/ur_dashboard_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/kuan/Work_Space/ros_ur/src/Universal_Robots_ROS2_Driver/ur_controllers -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/kuan/Work_Space/ros_ur/install/ur_controllers
+[6.652s] Invoking command in '/home/kuan/Work_Space/ros_ur/build/ur_controllers': AMENT_PREFIX_PATH=/home/kuan/Work_Space/ros_ur/install/ur_msgs:/home/kuan/Work_Space/ros_ur/install/ur_dashboard_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/kuan/Work_Space/ros_ur/install/ur_msgs:/home/kuan/Work_Space/ros_ur/install/ur_dashboard_msgs:/home/kuan/Work_Space/ros_ur/install/ur3_moveit_config:/home/kuan/Work_Space/ros_ur/install/webots_ros2_control:/home/kuan/Work_Space/ros_ur/install/webots_ros2_driver:/home/kuan/Work_Space/ros_ur/install/webots_ros2_msgs:/home/kuan/Work_Space/ros_ur/install/ur_moveit_config:/home/kuan/Work_Space/ros_ur/install/ur_description:/home/kuan/Work_Space/ros_ur/install/robotiq_description:/home/kuan/rviz2_ws/install:/home/kuan/Work_Space/ros_ur/install/webots_ros2:/home/kuan/Work_Space/ros_ur/install/ur3_webots:/home/kuan/Work_Space/ros_ur/install/ur3_vision:/opt/ros/humble LD_LIBRARY_PATH=/home/kuan/Work_Space/ros_ur/install/ur_msgs/lib:/home/kuan/Work_Space/ros_ur/install/ur_dashboard_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/kuan/Work_Space/ros_ur/install/ur_msgs/local/lib/python3.10/dist-packages:/home/kuan/Work_Space/ros_ur/install/ur_dashboard_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/kuan/Work_Space/ros_ur/build/ur_controllers -- -j16 -l16
+[6.798s] [  2%] [34m[1mRunning `/opt/ros/humble/bin/generate_parameter_library_cpp /home/kuan/Work_Space/ros_ur/build/ur_controllers/include/ur_controllers/gpio_controller_parameters.hpp /home/kuan/Work_Space/ros_ur/src/Universal_Robots_ROS2_Driver/ur_controllers/src/gpio_controller_parameters.yaml `[0m
+[6.810s] [  5%] [34m[1mRunning `/opt/ros/humble/bin/generate_parameter_library_cpp /home/kuan/Work_Space/ros_ur/build/ur_controllers/include/ur_controllers/speed_scaling_state_broadcaster_parameters.hpp /home/kuan/Work_Space/ros_ur/src/Universal_Robots_ROS2_Driver/ur_controllers/src/speed_scaling_state_broadcaster_parameters.yaml `[0m
+[6.813s] [  8%] [34m[1mRunning `/opt/ros/humble/bin/generate_parameter_library_cpp /home/kuan/Work_Space/ros_ur/build/ur_controllers/include/ur_controllers/tool_contact_controller_parameters.hpp /home/kuan/Work_Space/ros_ur/src/Universal_Robots_ROS2_Driver/ur_controllers/src/tool_contact_controller_parameters.yaml `[0m
+[6.817s] [ 11%] [34m[1mRunning `/opt/ros/humble/bin/generate_parameter_library_cpp /home/kuan/Work_Space/ros_ur/build/ur_controllers/include/ur_controllers/force_mode_controller_parameters.hpp /home/kuan/Work_Space/ros_ur/src/Universal_Robots_ROS2_Driver/ur_controllers/src/force_mode_controller_parameters.yaml `[0m
+[6.822s] [ 14%] [34m[1mRunning `/opt/ros/humble/bin/generate_parameter_library_cpp /home/kuan/Work_Space/ros_ur/build/ur_controllers/include/ur_controllers/scaled_joint_trajectory_controller_parameters.hpp /home/kuan/Work_Space/ros_ur/src/Universal_Robots_ROS2_Driver/ur_controllers/src/scaled_joint_trajectory_controller_parameters.yaml `[0m
+[7.404s] [ 17%] [34m[1mCreating deprecated header file /home/kuan/Work_Space/ros_ur/build/ur_controllers/include/speed_scaling_state_broadcaster_parameters.hpp[0m
+[7.405s] [ 20%] [34m[1mCreating deprecated header file /home/kuan/Work_Space/ros_ur/build/ur_controllers/include/gpio_controller_parameters.hpp[0m
+[7.412s] [ 23%] [34m[1mCreating deprecated header file /home/kuan/Work_Space/ros_ur/build/ur_controllers/include/force_mode_controller_parameters.hpp[0m
+[7.423s] [ 26%] [34m[1mCreating deprecated header file /home/kuan/Work_Space/ros_ur/build/ur_controllers/include/tool_contact_controller_parameters.hpp[0m
+[7.444s] [ 29%] [34m[1mCreating deprecated header file /home/kuan/Work_Space/ros_ur/build/ur_controllers/include/scaled_joint_trajectory_controller_parameters.hpp[0m
+[7.467s] [ 29%] Built target speed_scaling_state_broadcaster_parameters
+[7.471s] [ 29%] Built target gpio_controller_parameters
+[7.484s] [ 29%] Built target force_mode_controller_parameters
+[7.489s] [ 29%] Built target tool_contact_controller_parameters
+[7.511s] [ 29%] Built target scaled_joint_trajectory_controller_parameters
+[7.535s] [ 32%] [32mBuilding CXX object gmock/CMakeFiles/gmock.dir/src/gmock-all.cc.o[0m
+[7.543s] [ 35%] [32mBuilding CXX object gmock/CMakeFiles/gmock.dir/opt/ros/humble/src/gtest_vendor/src/gtest-all.cc.o[0m
+[7.550s] [ 38%] [32mBuilding CXX object gmock/CMakeFiles/gmock_main.dir/src/gmock_main.cc.o[0m
+[7.565s] [ 41%] [34m[1mRunning `/opt/ros/humble/bin/generate_parameter_library_cpp /home/kuan/Work_Space/ros_ur/build/ur_controllers/include/ur_controllers/passthrough_trajectory_controller_parameters.hpp /home/kuan/Work_Space/ros_ur/src/Universal_Robots_ROS2_Driver/ur_controllers/src/passthrough_trajectory_controller_parameters.yaml `[0m
+[7.565s] [ 44%] [34m[1mRunning `/opt/ros/humble/bin/generate_parameter_library_cpp /home/kuan/Work_Space/ros_ur/build/ur_controllers/include/ur_controllers/ur_configuration_controller_parameters.hpp /home/kuan/Work_Space/ros_ur/src/Universal_Robots_ROS2_Driver/ur_controllers/src/ur_configuration_controller_parameters.yaml `[0m
+[7.582s] [ 47%] [34m[1mRunning `/opt/ros/humble/bin/generate_parameter_library_cpp /home/kuan/Work_Space/ros_ur/build/ur_controllers/include/ur_controllers/freedrive_mode_controller_parameters.hpp /home/kuan/Work_Space/ros_ur/src/Universal_Robots_ROS2_Driver/ur_controllers/src/freedrive_mode_controller_parameters.yaml `[0m
+[8.031s] [ 50%] [34m[1mCreating deprecated header file /home/kuan/Work_Space/ros_ur/build/ur_controllers/include/ur_configuration_controller_parameters.hpp[0m
+[8.117s] [ 50%] Built target ur_configuration_controller_parameters
+[8.229s] [ 52%] [34m[1mCreating deprecated header file /home/kuan/Work_Space/ros_ur/build/ur_controllers/include/passthrough_trajectory_controller_parameters.hpp[0m
+[8.252s] [ 55%] [34m[1mCreating deprecated header file /home/kuan/Work_Space/ros_ur/build/ur_controllers/include/freedrive_mode_controller_parameters.hpp[0m
+[8.308s] [ 55%] Built target passthrough_trajectory_controller_parameters
+[8.341s] [ 55%] Built target freedrive_mode_controller_parameters
+[8.416s] [ 58%] [32mBuilding CXX object CMakeFiles/ur_controllers.dir/src/tool_contact_controller.cpp.o[0m
+[8.422s] [ 61%] [32mBuilding CXX object CMakeFiles/ur_controllers.dir/src/force_mode_controller.cpp.o[0m
+[8.427s] [ 64%] [32mBuilding CXX object CMakeFiles/ur_controllers.dir/src/speed_scaling_state_broadcaster.cpp.o[0m
+[8.429s] [ 67%] [32mBuilding CXX object CMakeFiles/ur_controllers.dir/src/scaled_joint_trajectory_controller.cpp.o[0m
+[8.437s] [ 70%] [32mBuilding CXX object CMakeFiles/ur_controllers.dir/src/freedrive_mode_controller.cpp.o[0m
+[10.765s] [ 73%] [32m[1mLinking CXX static library libgmock_main.a[0m
+[11.273s] [ 73%] Built target gmock_main
+[13.975s] [ 76%] [32m[1mLinking CXX static library libgmock.a[0m
+[14.181s] [ 76%] Built target gmock
+[17.156s] [ 85%] [32mBuilding CXX object CMakeFiles/ur_controllers.dir/src/gpio_controller.cpp.o[0m
+[17.156s] [ 85%] [32mBuilding CXX object CMakeFiles/ur_controllers.dir/src/ur_configuration_controller.cpp.o[0m
+[17.156s] [ 85%] [32mBuilding CXX object CMakeFiles/ur_controllers.dir/src/passthrough_trajectory_controller.cpp.o[0m
+[28.170s] [ 88%] [32m[1mLinking CXX shared library libur_controllers.so[0m
+[30.042s] [ 88%] Built target ur_controllers
+[30.069s] [ 91%] [32mBuilding CXX object CMakeFiles/test_load_force_mode_controller.dir/test/test_load_force_mode_controller.cpp.o[0m
+[30.070s] [ 94%] [32mBuilding CXX object CMakeFiles/test_load_freedrive_mode_controller.dir/test/test_load_freedrive_mode_controller.cpp.o[0m
+[34.879s] [ 97%] [32m[1mLinking CXX executable test_load_freedrive_mode_controller[0m
+[35.033s] [100%] [32m[1mLinking CXX executable test_load_force_mode_controller[0m
+[35.236s] [100%] Built target test_load_freedrive_mode_controller
+[35.371s] [100%] Built target test_load_force_mode_controller
+[35.386s] Invoked command in '/home/kuan/Work_Space/ros_ur/build/ur_controllers' returned '0': AMENT_PREFIX_PATH=/home/kuan/Work_Space/ros_ur/install/ur_msgs:/home/kuan/Work_Space/ros_ur/install/ur_dashboard_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/kuan/Work_Space/ros_ur/install/ur_msgs:/home/kuan/Work_Space/ros_ur/install/ur_dashboard_msgs:/home/kuan/Work_Space/ros_ur/install/ur3_moveit_config:/home/kuan/Work_Space/ros_ur/install/webots_ros2_control:/home/kuan/Work_Space/ros_ur/install/webots_ros2_driver:/home/kuan/Work_Space/ros_ur/install/webots_ros2_msgs:/home/kuan/Work_Space/ros_ur/install/ur_moveit_config:/home/kuan/Work_Space/ros_ur/install/ur_description:/home/kuan/Work_Space/ros_ur/install/robotiq_description:/home/kuan/rviz2_ws/install:/home/kuan/Work_Space/ros_ur/install/webots_ros2:/home/kuan/Work_Space/ros_ur/install/ur3_webots:/home/kuan/Work_Space/ros_ur/install/ur3_vision:/opt/ros/humble LD_LIBRARY_PATH=/home/kuan/Work_Space/ros_ur/install/ur_msgs/lib:/home/kuan/Work_Space/ros_ur/install/ur_dashboard_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/kuan/Work_Space/ros_ur/install/ur_msgs/local/lib/python3.10/dist-packages:/home/kuan/Work_Space/ros_ur/install/ur_dashboard_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/kuan/Work_Space/ros_ur/build/ur_controllers -- -j16 -l16
+[35.388s] Invoking command in '/home/kuan/Work_Space/ros_ur/build/ur_controllers': AMENT_PREFIX_PATH=/home/kuan/Work_Space/ros_ur/install/ur_msgs:/home/kuan/Work_Space/ros_ur/install/ur_dashboard_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/kuan/Work_Space/ros_ur/install/ur_msgs:/home/kuan/Work_Space/ros_ur/install/ur_dashboard_msgs:/home/kuan/Work_Space/ros_ur/install/ur3_moveit_config:/home/kuan/Work_Space/ros_ur/install/webots_ros2_control:/home/kuan/Work_Space/ros_ur/install/webots_ros2_driver:/home/kuan/Work_Space/ros_ur/install/webots_ros2_msgs:/home/kuan/Work_Space/ros_ur/install/ur_moveit_config:/home/kuan/Work_Space/ros_ur/install/ur_description:/home/kuan/Work_Space/ros_ur/install/robotiq_description:/home/kuan/rviz2_ws/install:/home/kuan/Work_Space/ros_ur/install/webots_ros2:/home/kuan/Work_Space/ros_ur/install/ur3_webots:/home/kuan/Work_Space/ros_ur/install/ur3_vision:/opt/ros/humble LD_LIBRARY_PATH=/home/kuan/Work_Space/ros_ur/install/ur_msgs/lib:/home/kuan/Work_Space/ros_ur/install/ur_dashboard_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/kuan/Work_Space/ros_ur/install/ur_msgs/local/lib/python3.10/dist-packages:/home/kuan/Work_Space/ros_ur/install/ur_dashboard_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/kuan/Work_Space/ros_ur/build/ur_controllers
+[35.396s] -- Install configuration: ""
+[35.396s] -- Execute custom install script
+[35.397s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/ur_controllers/include/ur_controllers/force_mode_controller_parameters.hpp
+[35.407s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/ur_controllers/include/ur_controllers/freedrive_mode_controller_parameters.hpp
+[35.418s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/ur_controllers/include/ur_controllers/gpio_controller_parameters.hpp
+[35.428s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/ur_controllers/include/ur_controllers/passthrough_trajectory_controller_parameters.hpp
+[35.438s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/ur_controllers/include/ur_controllers/scaled_joint_trajectory_controller_parameters.hpp
+[35.448s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/ur_controllers/include/ur_controllers/speed_scaling_state_broadcaster_parameters.hpp
+[35.458s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/ur_controllers/include/ur_controllers/tool_contact_controller_parameters.hpp
+[35.467s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/ur_controllers/include/ur_controllers/ur_configuration_controller_parameters.hpp
+[35.479s] -- Up-to-date symlink: /home/kuan/Work_Space/ros_ur/install/ur_controllers/include/ur_controllers/force_mode_controller_parameters.hpp
+[35.479s] -- Up-to-date symlink: /home/kuan/Work_Space/ros_ur/install/ur_controllers/include/ur_controllers/freedrive_mode_controller_parameters.hpp
+[35.479s] -- Up-to-date symlink: /home/kuan/Work_Space/ros_ur/install/ur_controllers/include/ur_controllers/gpio_controller_parameters.hpp
+[35.479s] -- Up-to-date symlink: /home/kuan/Work_Space/ros_ur/install/ur_controllers/include/ur_controllers/passthrough_trajectory_controller_parameters.hpp
+[35.480s] -- Up-to-date symlink: /home/kuan/Work_Space/ros_ur/install/ur_controllers/include/ur_controllers/scaled_joint_trajectory_controller_parameters.hpp
+[35.480s] -- Up-to-date symlink: /home/kuan/Work_Space/ros_ur/install/ur_controllers/include/ur_controllers/speed_scaling_state_broadcaster_parameters.hpp
+[35.480s] -- Up-to-date symlink: /home/kuan/Work_Space/ros_ur/install/ur_controllers/include/ur_controllers/tool_contact_controller_parameters.hpp
+[35.480s] -- Up-to-date symlink: /home/kuan/Work_Space/ros_ur/install/ur_controllers/include/ur_controllers/ur_configuration_controller_parameters.hpp
+[35.481s] -- Up-to-date symlink: /home/kuan/Work_Space/ros_ur/install/ur_controllers/include/ur_controllers/force_mode_controller_parameters.hpp
+[35.481s] -- Up-to-date symlink: /home/kuan/Work_Space/ros_ur/install/ur_controllers/include/ur_controllers/freedrive_mode_controller_parameters.hpp
+[35.481s] -- Up-to-date symlink: /home/kuan/Work_Space/ros_ur/install/ur_controllers/include/ur_controllers/gpio_controller_parameters.hpp
+[35.481s] -- Up-to-date symlink: /home/kuan/Work_Space/ros_ur/install/ur_controllers/include/ur_controllers/passthrough_trajectory_controller_parameters.hpp
+[35.481s] -- Up-to-date symlink: /home/kuan/Work_Space/ros_ur/install/ur_controllers/include/ur_controllers/scaled_joint_trajectory_controller_parameters.hpp
+[35.482s] -- Up-to-date symlink: /home/kuan/Work_Space/ros_ur/install/ur_controllers/include/ur_controllers/speed_scaling_state_broadcaster_parameters.hpp
+[35.482s] -- Up-to-date symlink: /home/kuan/Work_Space/ros_ur/install/ur_controllers/include/ur_controllers/tool_contact_controller_parameters.hpp
+[35.482s] -- Up-to-date symlink: /home/kuan/Work_Space/ros_ur/install/ur_controllers/include/ur_controllers/ur_configuration_controller_parameters.hpp
+[35.482s] -- Up-to-date symlink: /home/kuan/Work_Space/ros_ur/install/ur_controllers/include/ur_controllers/force_mode_controller_parameters.hpp
+[35.482s] -- Up-to-date symlink: /home/kuan/Work_Space/ros_ur/install/ur_controllers/include/ur_controllers/freedrive_mode_controller_parameters.hpp
+[35.482s] -- Up-to-date symlink: /home/kuan/Work_Space/ros_ur/install/ur_controllers/include/ur_controllers/gpio_controller_parameters.hpp
+[35.483s] -- Up-to-date symlink: /home/kuan/Work_Space/ros_ur/install/ur_controllers/include/ur_controllers/passthrough_trajectory_controller_parameters.hpp
+[35.483s] -- Up-to-date symlink: /home/kuan/Work_Space/ros_ur/install/ur_controllers/include/ur_controllers/scaled_joint_trajectory_controller_parameters.hpp
+[35.483s] -- Up-to-date symlink: /home/kuan/Work_Space/ros_ur/install/ur_controllers/include/ur_controllers/speed_scaling_state_broadcaster_parameters.hpp
+[35.483s] -- Up-to-date symlink: /home/kuan/Work_Space/ros_ur/install/ur_controllers/include/ur_controllers/tool_contact_controller_parameters.hpp
+[35.483s] -- Up-to-date symlink: /home/kuan/Work_Space/ros_ur/install/ur_controllers/include/ur_controllers/ur_configuration_controller_parameters.hpp
+[35.483s] -- Up-to-date symlink: /home/kuan/Work_Space/ros_ur/install/ur_controllers/include/ur_controllers/force_mode_controller_parameters.hpp
+[35.484s] -- Up-to-date symlink: /home/kuan/Work_Space/ros_ur/install/ur_controllers/include/ur_controllers/freedrive_mode_controller_parameters.hpp
+[35.484s] -- Up-to-date symlink: /home/kuan/Work_Space/ros_ur/install/ur_controllers/include/ur_controllers/gpio_controller_parameters.hpp
+[35.484s] -- Up-to-date symlink: /home/kuan/Work_Space/ros_ur/install/ur_controllers/include/ur_controllers/passthrough_trajectory_controller_parameters.hpp
+[35.484s] -- Up-to-date symlink: /home/kuan/Work_Space/ros_ur/install/ur_controllers/include/ur_controllers/scaled_joint_trajectory_controller_parameters.hpp
+[35.484s] -- Up-to-date symlink: /home/kuan/Work_Space/ros_ur/install/ur_controllers/include/ur_controllers/speed_scaling_state_broadcaster_parameters.hpp
+[35.484s] -- Up-to-date symlink: /home/kuan/Work_Space/ros_ur/install/ur_controllers/include/ur_controllers/tool_contact_controller_parameters.hpp
+[35.484s] -- Up-to-date symlink: /home/kuan/Work_Space/ros_ur/install/ur_controllers/include/ur_controllers/ur_configuration_controller_parameters.hpp
+[35.485s] -- Up-to-date symlink: /home/kuan/Work_Space/ros_ur/install/ur_controllers/include/ur_controllers/force_mode_controller_parameters.hpp
+[35.485s] -- Up-to-date symlink: /home/kuan/Work_Space/ros_ur/install/ur_controllers/include/ur_controllers/freedrive_mode_controller_parameters.hpp
+[35.485s] -- Up-to-date symlink: /home/kuan/Work_Space/ros_ur/install/ur_controllers/include/ur_controllers/gpio_controller_parameters.hpp
+[35.485s] -- Up-to-date symlink: /home/kuan/Work_Space/ros_ur/install/ur_controllers/include/ur_controllers/passthrough_trajectory_controller_parameters.hpp
+[35.485s] -- Up-to-date symlink: /home/kuan/Work_Space/ros_ur/install/ur_controllers/include/ur_controllers/scaled_joint_trajectory_controller_parameters.hpp
+[35.485s] -- Up-to-date symlink: /home/kuan/Work_Space/ros_ur/install/ur_controllers/include/ur_controllers/speed_scaling_state_broadcaster_parameters.hpp
+[35.485s] -- Up-to-date symlink: /home/kuan/Work_Space/ros_ur/install/ur_controllers/include/ur_controllers/tool_contact_controller_parameters.hpp
+[35.486s] -- Up-to-date symlink: /home/kuan/Work_Space/ros_ur/install/ur_controllers/include/ur_controllers/ur_configuration_controller_parameters.hpp
+[35.486s] -- Up-to-date symlink: /home/kuan/Work_Space/ros_ur/install/ur_controllers/include/ur_controllers/force_mode_controller_parameters.hpp
+[35.486s] -- Up-to-date symlink: /home/kuan/Work_Space/ros_ur/install/ur_controllers/include/ur_controllers/freedrive_mode_controller_parameters.hpp
+[35.486s] -- Up-to-date symlink: /home/kuan/Work_Space/ros_ur/install/ur_controllers/include/ur_controllers/gpio_controller_parameters.hpp
+[35.486s] -- Up-to-date symlink: /home/kuan/Work_Space/ros_ur/install/ur_controllers/include/ur_controllers/passthrough_trajectory_controller_parameters.hpp
+[35.486s] -- Up-to-date symlink: /home/kuan/Work_Space/ros_ur/install/ur_controllers/include/ur_controllers/scaled_joint_trajectory_controller_parameters.hpp
+[35.487s] -- Up-to-date symlink: /home/kuan/Work_Space/ros_ur/install/ur_controllers/include/ur_controllers/speed_scaling_state_broadcaster_parameters.hpp
+[35.487s] -- Up-to-date symlink: /home/kuan/Work_Space/ros_ur/install/ur_controllers/include/ur_controllers/tool_contact_controller_parameters.hpp
+[35.487s] -- Up-to-date symlink: /home/kuan/Work_Space/ros_ur/install/ur_controllers/include/ur_controllers/ur_configuration_controller_parameters.hpp
+[35.487s] -- Up-to-date symlink: /home/kuan/Work_Space/ros_ur/install/ur_controllers/include/ur_controllers/force_mode_controller_parameters.hpp
+[35.487s] -- Up-to-date symlink: /home/kuan/Work_Space/ros_ur/install/ur_controllers/include/ur_controllers/freedrive_mode_controller_parameters.hpp
+[35.487s] -- Up-to-date symlink: /home/kuan/Work_Space/ros_ur/install/ur_controllers/include/ur_controllers/gpio_controller_parameters.hpp
+[35.488s] -- Up-to-date symlink: /home/kuan/Work_Space/ros_ur/install/ur_controllers/include/ur_controllers/passthrough_trajectory_controller_parameters.hpp
+[35.488s] -- Up-to-date symlink: /home/kuan/Work_Space/ros_ur/install/ur_controllers/include/ur_controllers/scaled_joint_trajectory_controller_parameters.hpp
+[35.488s] -- Up-to-date symlink: /home/kuan/Work_Space/ros_ur/install/ur_controllers/include/ur_controllers/speed_scaling_state_broadcaster_parameters.hpp
+[35.488s] -- Up-to-date symlink: /home/kuan/Work_Space/ros_ur/install/ur_controllers/include/ur_controllers/tool_contact_controller_parameters.hpp
+[35.488s] -- Up-to-date symlink: /home/kuan/Work_Space/ros_ur/install/ur_controllers/include/ur_controllers/ur_configuration_controller_parameters.hpp
+[35.488s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/ur_controllers/share/ur_controllers//controller_plugins.xml
+[35.500s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/ur_controllers/lib/libur_controllers.so
+[35.511s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/ur_controllers/include/ur_controllers/force_mode_controller.hpp
+[35.522s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/ur_controllers/include/ur_controllers/freedrive_mode_controller.hpp
+[35.534s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/ur_controllers/include/ur_controllers/gpio_controller.hpp
+[35.545s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/ur_controllers/include/ur_controllers/passthrough_trajectory_controller.hpp
+[35.555s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/ur_controllers/include/ur_controllers/scaled_joint_trajectory_controller.hpp
+[35.566s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/ur_controllers/include/ur_controllers/speed_scaling_state_broadcaster.hpp
+[35.576s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/ur_controllers/include/ur_controllers/tool_contact_controller.hpp
+[35.587s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/ur_controllers/include/ur_controllers/ur_configuration_controller.hpp
+[35.600s] -- Up-to-date symlink: /home/kuan/Work_Space/ros_ur/install/ur_controllers/share/ur_controllers/controller_plugins.xml
+[35.600s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/ur_controllers/share/ur_controllers/environment/library_path.sh
+[35.611s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/ur_controllers/share/ur_controllers/environment/library_path.dsv
+[35.623s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/ur_controllers/share/ament_index/resource_index/package_run_dependencies/ur_controllers
+[35.634s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/ur_controllers/share/ament_index/resource_index/parent_prefix_path/ur_controllers
+[35.646s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/ur_controllers/share/ur_controllers/environment/ament_prefix_path.sh
+[35.656s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/ur_controllers/share/ur_controllers/environment/ament_prefix_path.dsv
+[35.667s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/ur_controllers/share/ur_controllers/environment/path.sh
+[35.678s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/ur_controllers/share/ur_controllers/environment/path.dsv
+[35.688s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/ur_controllers/share/ur_controllers/local_setup.bash
+[35.700s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/ur_controllers/share/ur_controllers/local_setup.sh
+[35.711s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/ur_controllers/share/ur_controllers/local_setup.zsh
+[35.721s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/ur_controllers/share/ur_controllers/local_setup.dsv
+[35.732s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/ur_controllers/share/ur_controllers/package.dsv
+[35.743s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/ur_controllers/share/ament_index/resource_index/packages/ur_controllers
+[35.753s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/ur_controllers/share/ament_index/resource_index/controller_interface__pluginlib__plugin/ur_controllers
+[35.763s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/ur_controllers/share/ur_controllers/cmake/ament_cmake_export_dependencies-extras.cmake
+[35.773s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/ur_controllers/share/ur_controllers/cmake/ament_cmake_export_include_directories-extras.cmake
+[35.782s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/ur_controllers/share/ur_controllers/cmake/ament_cmake_export_libraries-extras.cmake
+[35.792s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/ur_controllers/share/ur_controllers/cmake/ur_controllersConfig.cmake
+[35.802s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/ur_controllers/share/ur_controllers/cmake/ur_controllersConfig-version.cmake
+[35.812s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/ur_controllers/share/ur_controllers/package.xml
+[35.827s] Invoked command in '/home/kuan/Work_Space/ros_ur/build/ur_controllers' returned '0': AMENT_PREFIX_PATH=/home/kuan/Work_Space/ros_ur/install/ur_msgs:/home/kuan/Work_Space/ros_ur/install/ur_dashboard_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/kuan/Work_Space/ros_ur/install/ur_msgs:/home/kuan/Work_Space/ros_ur/install/ur_dashboard_msgs:/home/kuan/Work_Space/ros_ur/install/ur3_moveit_config:/home/kuan/Work_Space/ros_ur/install/webots_ros2_control:/home/kuan/Work_Space/ros_ur/install/webots_ros2_driver:/home/kuan/Work_Space/ros_ur/install/webots_ros2_msgs:/home/kuan/Work_Space/ros_ur/install/ur_moveit_config:/home/kuan/Work_Space/ros_ur/install/ur_description:/home/kuan/Work_Space/ros_ur/install/robotiq_description:/home/kuan/rviz2_ws/install:/home/kuan/Work_Space/ros_ur/install/webots_ros2:/home/kuan/Work_Space/ros_ur/install/ur3_webots:/home/kuan/Work_Space/ros_ur/install/ur3_vision:/opt/ros/humble LD_LIBRARY_PATH=/home/kuan/Work_Space/ros_ur/install/ur_msgs/lib:/home/kuan/Work_Space/ros_ur/install/ur_dashboard_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/kuan/Work_Space/ros_ur/install/ur_msgs/local/lib/python3.10/dist-packages:/home/kuan/Work_Space/ros_ur/install/ur_dashboard_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/kuan/Work_Space/ros_ur/build/ur_controllers

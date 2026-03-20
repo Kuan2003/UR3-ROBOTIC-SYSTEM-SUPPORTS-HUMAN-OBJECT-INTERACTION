@@ -1,0 +1,88 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-8dd0cd22cc33dcd89abf.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "webots_ros2_control",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-69974367a86f73328964.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "webots_ros2_control::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-webots_ros2_control-5ccadaa74a474efd1c5a.json",
+					"name" : "webots_ros2_control",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "webots_ros2_control_system::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-webots_ros2_control_system-47e7c4adbb2260d351cf.json",
+					"name" : "webots_ros2_control_system",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "webots_ros2_control_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-webots_ros2_control_uninstall-4f49faaa9ee5bbcdf02b.json",
+					"name" : "webots_ros2_control_uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/kuan/Work_Space/ros_ur/build/webots_ros2_control",
+		"source" : "/home/kuan/Work_Space/ros_ur/src/webots_ros2/webots_ros2_control"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

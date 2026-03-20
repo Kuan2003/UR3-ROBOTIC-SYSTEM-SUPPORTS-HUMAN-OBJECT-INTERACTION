@@ -1,0 +1,1 @@
+/home/kuan/Work_Space/ros_ur/build/ur_msgs/rosidl_typesupport_fastrtps_c/ur_msgs/msg/detail/robot_mode_data_msg__rosidl_typesupport_fastrtps_c.h

@@ -1,0 +1,1 @@
+/home/kuan/Work_Space/ros_ur/build/ur_calibration/ament_cmake_core/ur_calibrationConfig-version.cmake

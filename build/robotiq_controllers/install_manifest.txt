@@ -1,0 +1,3 @@
+/home/kuan/Work_Space/ros_ur/install/robotiq_controllers/lib/librobotiq_controllers.so
+/home/kuan/Work_Space/ros_ur/install/robotiq_controllers/share/robotiq_controllers/cmake/export_robotiq_controllersExport.cmake
+/home/kuan/Work_Space/ros_ur/install/robotiq_controllers/share/robotiq_controllers/cmake/export_robotiq_controllersExport-noconfig.cmake

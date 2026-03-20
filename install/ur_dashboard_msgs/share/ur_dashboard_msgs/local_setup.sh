@@ -1,0 +1,1 @@
+/home/kuan/Work_Space/ros_ur/build/ur_dashboard_msgs/ament_cmake_environment_hooks/local_setup.sh

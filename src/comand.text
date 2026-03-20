@@ -1,0 +1,69 @@
+#đóng gripper
+"""ros2 topic pub --once /ur3e/ur3e_gripper_controller/commands \
+  std_msgs/msg/Float64MultiArray "data: [0.0001]"
+"""
+"""
+ros2 topic pub --once /ur3e/ur3e_gripper_controller/commands \
+  std_msgs/msg/Float64MultiArray "data: [0.8]"
+"""
+
+"""
+ros2 action send_goal /ur3e/ur3e_joint_trajectory_controller/follow_joint_trajectory \
+  control_msgs/action/FollowJointTrajectory \
+  "{
+    trajectory: {
+      joint_names: [shoulder_pan_joint, shoulder_lift_joint, elbow_joint, wrist_1_joint, wrist_2_joint, wrist_3_joint],
+      points: [{
+        positions: [0.0, -1.0, 1.0, -1.57, 0.0, 0.0],
+        time_from_start: {sec: 3, nanosec: 0}
+      }]
+    }
+  }"
+"""
+
+
+ros2 launch ur3_webots robot_launch.py
+ros2 launch ur3_moveit_config move_group.launch.py
+ros2 launch ur3_moveit_config moveit_rviz.launch.py
+ros2 control list_controllers -c /ur3e/controller_manager
+
+# test nhanh MoveIt + Webots (3 terminal)
+# terminal 1:
+cd /home/kuan/Work_Space/ros_ur
+source install/setup.bash
+ros2 launch ur3_webots robot_launch.py
+
+# terminal 2:
+cd /home/kuan/Work_Space/ros_ur
+source install/setup.bash
+ros2 launch ur3_moveit_config move_group.launch.py
+
+# terminal 3:
+cd /home/kuan/Work_Space/ros_ur
+source install/setup.bash
+source ~/rviz2_ws/install/setup.bash
+ros2 launch ur3_moveit_config moveit_rviz.launch.py
+
+# check action server execute của controller:
+ros2 action list | grep ur3e_joint_trajectory_controller
+
+
+
+
+
+
+
+
+####
+mô tả bài toán:
+Giả sử bạn là một chuyên gia trong lĩnh vực AI và robotics. Tôi cần bạn hướng dẫn tôi triển khai một dự án ứng dụng nhận diện hành động của người tương tác với vật vào robot để hỗ trợ con người trong hoạt động hằng ngày. Cụ thể bài toán như sau: 
+- Hành động gồm có no_interaction, canceled, pick_up, place_down, present_for_filling, retract_after_fill, steady_holding
+- Tôi đã thiết kế một mô hình nhận diện hành động của con người dựa trên posec3d có sự tinh chỉnh mô hình là sẽ thêm kênh object kết hợp với các kênh pose cũ của heatmap. Cụ thể training thiết kế ra sao nằm ở file finetune_kaggle.py
+- Sử dụng cánh tay robot ur3 sẽ thự hiện các hành động tương ứng theo các ngữ cảnh sau:
++ Nếu người cầm cốc đặt vào vùng để vật thì robot sẽ gắp chai nước và rót nước vào cốc
++Nếu người đặt đĩa thì robot sẽ gắp bánh đặt vào đĩa
++ Nếu người đặt hộp thì robot sẽ gắp hoa quả để vào đĩa
++ Nếu người thực hiện hành động canceled như giật tay lại, đang đưa tay ra thì dịch tay sang chỗ khác... thì robot sẽ đứng yên quay trở lại vị trí chờ.
+-Hiện tại tôi đang muốn triển khai dự án là đặt vật lên chỗ đặt thì robot mới bắt đầu thực hiện. Sau này sẽ triển khai phần tiếp theo là tương tác robot song song với hành động của người luôn. Ví dụ như khi người thực hiện hành động cầm vật lên là robot cũng sẽ gắp vật tương ứng sau đó chờ ỏ tư thế chờ đến khi người present_for_filling thì sẽ thả đồ vào.
+- Hiện tại tôi đã triển khai mô phỏng robot trong webots và mới chỉ điều khiển qua cách điều khiển thông qua gửi action gửi vị trí góc khớp để điều khiển. 
+Bạn đã nắm rõ mô tả bài toán chưa?

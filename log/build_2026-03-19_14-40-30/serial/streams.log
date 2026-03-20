@@ -1,0 +1,58 @@
+[0.041s] Invoking command in '/home/kuan/Work_Space/ros_ur/build/serial': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/kuan/Work_Space/ros_ur/install/webots_ros2:/home/kuan/Work_Space/ros_ur/install/ur3_webots:/home/kuan/Work_Space/ros_ur/install/ur3_vision:/opt/ros/humble /usr/bin/cmake /home/kuan/Work_Space/ros_ur/src/serial -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/kuan/Work_Space/ros_ur/install/serial
+[0.187s] -- The C compiler identification is GNU 11.4.0
+[0.299s] -- The CXX compiler identification is GNU 11.4.0
+[0.312s] -- Detecting C compiler ABI info
+[0.450s] -- Detecting C compiler ABI info - done
+[0.457s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.457s] -- Detecting C compile features
+[0.457s] -- Detecting C compile features - done
+[0.460s] -- Detecting CXX compiler ABI info
+[0.608s] -- Detecting CXX compiler ABI info - done
+[0.616s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.617s] -- Detecting CXX compile features
+[0.617s] -- Detecting CXX compile features - done
+[0.620s] -- Found ament_cmake: 1.3.13 (/opt/ros/humble/share/ament_cmake/cmake)
+[1.786s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[1.942s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[2.413s] -- Configuring done
+[2.422s] -- Generating done
+[2.429s] -- Build files have been written to: /home/kuan/Work_Space/ros_ur/build/serial
+[2.459s] Invoked command in '/home/kuan/Work_Space/ros_ur/build/serial' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/kuan/Work_Space/ros_ur/install/webots_ros2:/home/kuan/Work_Space/ros_ur/install/ur3_webots:/home/kuan/Work_Space/ros_ur/install/ur3_vision:/opt/ros/humble /usr/bin/cmake /home/kuan/Work_Space/ros_ur/src/serial -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/kuan/Work_Space/ros_ur/install/serial
+[2.460s] Invoking command in '/home/kuan/Work_Space/ros_ur/build/serial': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/kuan/Work_Space/ros_ur/install/webots_ros2:/home/kuan/Work_Space/ros_ur/install/ur3_webots:/home/kuan/Work_Space/ros_ur/install/ur3_vision:/opt/ros/humble /usr/bin/cmake --build /home/kuan/Work_Space/ros_ur/build/serial -- -j16 -l16
+[2.666s] [ 25%] [32mBuilding CXX object CMakeFiles/serial.dir/src/serial.cc.o[0m
+[2.678s] [ 50%] [32mBuilding CXX object CMakeFiles/serial.dir/src/impl/unix.cc.o[0m
+[2.683s] [ 75%] [32mBuilding CXX object CMakeFiles/serial.dir/src/impl/list_ports/list_ports_linux.cc.o[0m
+[4.465s] [100%] [32m[1mLinking CXX static library libserial.a[0m
+[4.730s] [100%] Built target serial
+[4.796s] Invoked command in '/home/kuan/Work_Space/ros_ur/build/serial' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/kuan/Work_Space/ros_ur/install/webots_ros2:/home/kuan/Work_Space/ros_ur/install/ur3_webots:/home/kuan/Work_Space/ros_ur/install/ur3_vision:/opt/ros/humble /usr/bin/cmake --build /home/kuan/Work_Space/ros_ur/build/serial -- -j16 -l16
+[4.796s] Invoking command in '/home/kuan/Work_Space/ros_ur/build/serial': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/kuan/Work_Space/ros_ur/install/webots_ros2:/home/kuan/Work_Space/ros_ur/install/ur3_webots:/home/kuan/Work_Space/ros_ur/install/ur3_vision:/opt/ros/humble /usr/bin/cmake --install /home/kuan/Work_Space/ros_ur/build/serial
+[4.824s] -- Install configuration: ""
+[4.825s] -- Execute custom install script
+[4.831s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/serial/include/serial/impl/unix.h
+[4.884s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/serial/include/serial/impl/win.h
+[4.925s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/serial/include/serial/serial.h
+[4.967s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/serial/include/serial/v8stdint.h
+[5.006s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/serial/share/serial/environment/library_path.sh
+[5.044s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/serial/share/serial/environment/library_path.dsv
+[5.089s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/serial/share/ament_index/resource_index/package_run_dependencies/serial
+[5.118s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/serial/share/ament_index/resource_index/parent_prefix_path/serial
+[5.139s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/serial/share/serial/environment/ament_prefix_path.sh
+[5.197s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/serial/share/serial/environment/ament_prefix_path.dsv
+[5.225s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/serial/share/serial/environment/path.sh
+[5.268s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/serial/share/serial/environment/path.dsv
+[5.315s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/serial/share/serial/local_setup.bash
+[5.361s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/serial/share/serial/local_setup.sh
+[5.393s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/serial/share/serial/local_setup.zsh
+[5.437s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/serial/share/serial/local_setup.dsv
+[5.483s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/serial/share/serial/package.dsv
+[5.513s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/serial/share/ament_index/resource_index/packages/serial
+[5.538s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/serial/share/serial/cmake/ament_cmake_export_include_directories-extras.cmake
+[5.583s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/serial/share/serial/cmake/ament_cmake_export_libraries-extras.cmake
+[5.629s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/serial/share/serial/cmake/ament_cmake_export_targets-extras.cmake
+[5.666s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/serial/share/serial/cmake/serialConfig.cmake
+[5.710s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/serial/share/serial/cmake/serialConfig-version.cmake
+[5.752s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/serial/share/serial/package.xml
+[5.793s] -- Installing: /home/kuan/Work_Space/ros_ur/install/serial/lib/libserial.a
+[5.797s] -- Installing: /home/kuan/Work_Space/ros_ur/install/serial/share/serial/cmake/export_serialExport.cmake
+[5.798s] -- Installing: /home/kuan/Work_Space/ros_ur/install/serial/share/serial/cmake/export_serialExport-noconfig.cmake
+[5.805s] Invoked command in '/home/kuan/Work_Space/ros_ur/build/serial' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/kuan/Work_Space/ros_ur/install/webots_ros2:/home/kuan/Work_Space/ros_ur/install/ur3_webots:/home/kuan/Work_Space/ros_ur/install/ur3_vision:/opt/ros/humble /usr/bin/cmake --install /home/kuan/Work_Space/ros_ur/build/serial

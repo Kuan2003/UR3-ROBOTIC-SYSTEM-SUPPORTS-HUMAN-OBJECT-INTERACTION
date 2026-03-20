@@ -1,0 +1,1 @@
+/home/kuan/Work_Space/ros_ur/build/ur/ament_cmake_core/urConfig-version.cmake

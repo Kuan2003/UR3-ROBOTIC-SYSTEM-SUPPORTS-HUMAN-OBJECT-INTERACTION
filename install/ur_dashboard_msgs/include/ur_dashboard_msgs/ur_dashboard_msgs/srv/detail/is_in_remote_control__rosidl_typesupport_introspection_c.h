@@ -1,0 +1,1 @@
+/home/kuan/Work_Space/ros_ur/build/ur_dashboard_msgs/rosidl_typesupport_introspection_c/ur_dashboard_msgs/srv/detail/is_in_remote_control__rosidl_typesupport_introspection_c.h

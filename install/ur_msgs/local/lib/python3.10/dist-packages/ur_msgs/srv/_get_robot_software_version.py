@@ -1,0 +1,1 @@
+/home/kuan/Work_Space/ros_ur/build/ur_msgs/rosidl_generator_py/ur_msgs/srv/_get_robot_software_version.py

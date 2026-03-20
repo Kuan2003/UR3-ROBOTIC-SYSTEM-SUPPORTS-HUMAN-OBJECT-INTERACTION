@@ -1,0 +1,15 @@
+package.xml
+setup.cfg
+setup.py
+resource/ur3_vision
+ur3_vision/__init__.py
+ur3_vision/finetune_kaggle.py
+ur3_vision/inference.py
+ur3_vision/interface.py
+ur3_vision.egg-info/PKG-INFO
+ur3_vision.egg-info/SOURCES.txt
+ur3_vision.egg-info/dependency_links.txt
+ur3_vision.egg-info/entry_points.txt
+ur3_vision.egg-info/requires.txt
+ur3_vision.egg-info/top_level.txt
+ur3_vision.egg-info/zip-safe

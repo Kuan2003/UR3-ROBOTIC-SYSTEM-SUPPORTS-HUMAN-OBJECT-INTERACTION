@@ -1,0 +1,73 @@
+[0.043s] Invoking command in '/home/kuan/Work_Space/ros_ur/build/ur_moveit_config': AMENT_PREFIX_PATH=/home/kuan/Work_Space/ros_ur/install/ur_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/kuan/Work_Space/ros_ur/install/ur_description:/home/kuan/Work_Space/ros_ur/install/ur3_moveit_config:/home/kuan/Work_Space/ros_ur/install/webots_ros2_control:/home/kuan/Work_Space/ros_ur/install/webots_ros2_driver:/home/kuan/Work_Space/ros_ur/install/webots_ros2_msgs:/home/kuan/Work_Space/ros_ur/install/ur_moveit_config:/home/kuan/Work_Space/ros_ur/install/robotiq_description:/home/kuan/rviz2_ws/install:/home/kuan/Work_Space/ros_ur/install/webots_ros2:/home/kuan/Work_Space/ros_ur/install/ur3_webots:/home/kuan/Work_Space/ros_ur/install/ur3_vision:/opt/ros/humble /usr/bin/cmake /home/kuan/Work_Space/ros_ur/src/Universal_Robots_ROS2_Driver/ur_moveit_config -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/kuan/Work_Space/ros_ur/install/ur_moveit_config
+[0.499s] -- The C compiler identification is GNU 11.4.0
+[0.804s] -- The CXX compiler identification is GNU 11.4.0
+[0.833s] -- Detecting C compiler ABI info
+[1.186s] -- Detecting C compiler ABI info - done
+[1.215s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.219s] -- Detecting C compile features
+[1.219s] -- Detecting C compile features - done
+[1.229s] -- Detecting CXX compiler ABI info
+[1.703s] -- Detecting CXX compiler ABI info - done
+[1.743s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.743s] -- Detecting CXX compile features
+[1.751s] -- Detecting CXX compile features - done
+[1.760s] -- Found ament_cmake: 1.3.13 (/opt/ros/humble/share/ament_cmake/cmake)
+[4.649s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[4.927s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[5.901s] -- Configuring done
+[5.932s] -- Generating done
+[5.945s] -- Build files have been written to: /home/kuan/Work_Space/ros_ur/build/ur_moveit_config
+[5.977s] Invoked command in '/home/kuan/Work_Space/ros_ur/build/ur_moveit_config' returned '0': AMENT_PREFIX_PATH=/home/kuan/Work_Space/ros_ur/install/ur_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/kuan/Work_Space/ros_ur/install/ur_description:/home/kuan/Work_Space/ros_ur/install/ur3_moveit_config:/home/kuan/Work_Space/ros_ur/install/webots_ros2_control:/home/kuan/Work_Space/ros_ur/install/webots_ros2_driver:/home/kuan/Work_Space/ros_ur/install/webots_ros2_msgs:/home/kuan/Work_Space/ros_ur/install/ur_moveit_config:/home/kuan/Work_Space/ros_ur/install/robotiq_description:/home/kuan/rviz2_ws/install:/home/kuan/Work_Space/ros_ur/install/webots_ros2:/home/kuan/Work_Space/ros_ur/install/ur3_webots:/home/kuan/Work_Space/ros_ur/install/ur3_vision:/opt/ros/humble /usr/bin/cmake /home/kuan/Work_Space/ros_ur/src/Universal_Robots_ROS2_Driver/ur_moveit_config -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/kuan/Work_Space/ros_ur/install/ur_moveit_config
+[5.978s] Invoking command in '/home/kuan/Work_Space/ros_ur/build/ur_moveit_config': AMENT_PREFIX_PATH=/home/kuan/Work_Space/ros_ur/install/ur_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/kuan/Work_Space/ros_ur/install/ur_description:/home/kuan/Work_Space/ros_ur/install/ur3_moveit_config:/home/kuan/Work_Space/ros_ur/install/webots_ros2_control:/home/kuan/Work_Space/ros_ur/install/webots_ros2_driver:/home/kuan/Work_Space/ros_ur/install/webots_ros2_msgs:/home/kuan/Work_Space/ros_ur/install/ur_moveit_config:/home/kuan/Work_Space/ros_ur/install/robotiq_description:/home/kuan/rviz2_ws/install:/home/kuan/Work_Space/ros_ur/install/webots_ros2:/home/kuan/Work_Space/ros_ur/install/ur3_webots:/home/kuan/Work_Space/ros_ur/install/ur3_vision:/opt/ros/humble /usr/bin/cmake --build /home/kuan/Work_Space/ros_ur/build/ur_moveit_config -- -j16 -l16
+[6.277s] Built target ament_cmake_python_symlink_ur_moveit_config
+[7.483s] running egg_info
+[7.564s] creating ur_moveit_config.egg-info
+[7.565s] writing ur_moveit_config.egg-info/PKG-INFO
+[7.565s] writing dependency_links to ur_moveit_config.egg-info/dependency_links.txt
+[7.566s] writing top-level names to ur_moveit_config.egg-info/top_level.txt
+[7.566s] writing manifest file 'ur_moveit_config.egg-info/SOURCES.txt'
+[7.788s] reading manifest file 'ur_moveit_config.egg-info/SOURCES.txt'
+[7.790s] writing manifest file 'ur_moveit_config.egg-info/SOURCES.txt'
+[8.051s] Built target ament_cmake_python_build_ur_moveit_config_egg
+[8.098s] Invoked command in '/home/kuan/Work_Space/ros_ur/build/ur_moveit_config' returned '0': AMENT_PREFIX_PATH=/home/kuan/Work_Space/ros_ur/install/ur_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/kuan/Work_Space/ros_ur/install/ur_description:/home/kuan/Work_Space/ros_ur/install/ur3_moveit_config:/home/kuan/Work_Space/ros_ur/install/webots_ros2_control:/home/kuan/Work_Space/ros_ur/install/webots_ros2_driver:/home/kuan/Work_Space/ros_ur/install/webots_ros2_msgs:/home/kuan/Work_Space/ros_ur/install/ur_moveit_config:/home/kuan/Work_Space/ros_ur/install/robotiq_description:/home/kuan/rviz2_ws/install:/home/kuan/Work_Space/ros_ur/install/webots_ros2:/home/kuan/Work_Space/ros_ur/install/ur3_webots:/home/kuan/Work_Space/ros_ur/install/ur3_vision:/opt/ros/humble /usr/bin/cmake --build /home/kuan/Work_Space/ros_ur/build/ur_moveit_config -- -j16 -l16
+[8.099s] Invoking command in '/home/kuan/Work_Space/ros_ur/build/ur_moveit_config': AMENT_PREFIX_PATH=/home/kuan/Work_Space/ros_ur/install/ur_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/kuan/Work_Space/ros_ur/install/ur_description:/home/kuan/Work_Space/ros_ur/install/ur3_moveit_config:/home/kuan/Work_Space/ros_ur/install/webots_ros2_control:/home/kuan/Work_Space/ros_ur/install/webots_ros2_driver:/home/kuan/Work_Space/ros_ur/install/webots_ros2_msgs:/home/kuan/Work_Space/ros_ur/install/ur_moveit_config:/home/kuan/Work_Space/ros_ur/install/robotiq_description:/home/kuan/rviz2_ws/install:/home/kuan/Work_Space/ros_ur/install/webots_ros2:/home/kuan/Work_Space/ros_ur/install/ur3_webots:/home/kuan/Work_Space/ros_ur/install/ur3_vision:/opt/ros/humble /usr/bin/cmake --install /home/kuan/Work_Space/ros_ur/build/ur_moveit_config
+[8.131s] -- Install configuration: ""
+[8.138s] -- Execute custom install script
+[8.138s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/ur_moveit_config/share/ur_moveit_config/config/controllers.yaml
+[8.172s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/ur_moveit_config/share/ur_moveit_config/config/joint_limits.yaml
+[8.210s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/ur_moveit_config/share/ur_moveit_config/config/kinematics.yaml
+[8.251s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/ur_moveit_config/share/ur_moveit_config/config/ompl_planning.yaml
+[8.288s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/ur_moveit_config/share/ur_moveit_config/config/ur_servo.yaml
+[8.324s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/ur_moveit_config/share/ur_moveit_config/launch/ur_moveit.launch.py
+[8.361s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/ur_moveit_config/share/ur_moveit_config/rviz/view_robot.rviz
+[8.400s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/ur_moveit_config/share/ur_moveit_config/srdf/ur.srdf.xacro
+[8.441s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/ur_moveit_config/share/ur_moveit_config/srdf/ur_macro.srdf.xacro
+[8.479s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/ur_moveit_config/share/ur_moveit_config/environment/pythonpath.sh
+[8.521s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/ur_moveit_config/share/ur_moveit_config/environment/pythonpath.dsv
+[8.566s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/ur_moveit_config/local/lib/python3.10/dist-packages/ur_moveit_config-2.12.0-py3.10.egg-info/PKG-INFO
+[8.618s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/ur_moveit_config/local/lib/python3.10/dist-packages/ur_moveit_config-2.12.0-py3.10.egg-info/SOURCES.txt
+[8.700s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/ur_moveit_config/local/lib/python3.10/dist-packages/ur_moveit_config-2.12.0-py3.10.egg-info/dependency_links.txt
+[8.764s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/ur_moveit_config/local/lib/python3.10/dist-packages/ur_moveit_config-2.12.0-py3.10.egg-info/top_level.txt
+[8.804s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/ur_moveit_config/local/lib/python3.10/dist-packages/ur_moveit_config/__init__.py
+[8.843s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/ur_moveit_config/local/lib/python3.10/dist-packages/ur_moveit_config/launch_common.py
+[8.888s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/ur_moveit_config/local/lib/python3.10/dist-packages/launch_common.py
+[8.931s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/ur_moveit_config/share/ament_index/resource_index/package_run_dependencies/ur_moveit_config
+[8.974s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/ur_moveit_config/share/ament_index/resource_index/parent_prefix_path/ur_moveit_config
+[9.014s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/ur_moveit_config/share/ur_moveit_config/environment/ament_prefix_path.sh
+[9.062s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/ur_moveit_config/share/ur_moveit_config/environment/ament_prefix_path.dsv
+[9.097s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/ur_moveit_config/share/ur_moveit_config/environment/path.sh
+[9.140s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/ur_moveit_config/share/ur_moveit_config/environment/path.dsv
+[9.182s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/ur_moveit_config/share/ur_moveit_config/local_setup.bash
+[9.225s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/ur_moveit_config/share/ur_moveit_config/local_setup.sh
+[9.249s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/ur_moveit_config/share/ur_moveit_config/local_setup.zsh
+[9.274s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/ur_moveit_config/share/ur_moveit_config/local_setup.dsv
+[9.310s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/ur_moveit_config/share/ur_moveit_config/package.dsv
+[9.349s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/ur_moveit_config/share/ament_index/resource_index/packages/ur_moveit_config
+[9.379s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/ur_moveit_config/share/ur_moveit_config/cmake/ur_moveit_configConfig.cmake
+[9.429s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/ur_moveit_config/share/ur_moveit_config/cmake/ur_moveit_configConfig-version.cmake
+[9.503s] -- Symlinking: /home/kuan/Work_Space/ros_ur/install/ur_moveit_config/share/ur_moveit_config/package.xml
+[9.776s] Listing '/home/kuan/Work_Space/ros_ur/install/ur_moveit_config/local/lib/python3.10/dist-packages/ur_moveit_config'...
+[9.776s] Compiling '/home/kuan/Work_Space/ros_ur/install/ur_moveit_config/local/lib/python3.10/dist-packages/ur_moveit_config/__init__.py'...
+[9.776s] Compiling '/home/kuan/Work_Space/ros_ur/install/ur_moveit_config/local/lib/python3.10/dist-packages/ur_moveit_config/launch_common.py'...
+[9.934s] Compiling '/home/kuan/Work_Space/ros_ur/install/ur_moveit_config/local/lib/python3.10/dist-packages/launch_common.py'...
+[9.972s] Invoked command in '/home/kuan/Work_Space/ros_ur/build/ur_moveit_config' returned '0': AMENT_PREFIX_PATH=/home/kuan/Work_Space/ros_ur/install/ur_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/kuan/Work_Space/ros_ur/install/ur_description:/home/kuan/Work_Space/ros_ur/install/ur3_moveit_config:/home/kuan/Work_Space/ros_ur/install/webots_ros2_control:/home/kuan/Work_Space/ros_ur/install/webots_ros2_driver:/home/kuan/Work_Space/ros_ur/install/webots_ros2_msgs:/home/kuan/Work_Space/ros_ur/install/ur_moveit_config:/home/kuan/Work_Space/ros_ur/install/robotiq_description:/home/kuan/rviz2_ws/install:/home/kuan/Work_Space/ros_ur/install/webots_ros2:/home/kuan/Work_Space/ros_ur/install/ur3_webots:/home/kuan/Work_Space/ros_ur/install/ur3_vision:/opt/ros/humble /usr/bin/cmake --install /home/kuan/Work_Space/ros_ur/build/ur_moveit_config

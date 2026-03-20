@@ -1,0 +1,1 @@
+/home/kuan/Work_Space/ros_ur/src/ur3_moveit_config/launch/setup_assistant.launch.py

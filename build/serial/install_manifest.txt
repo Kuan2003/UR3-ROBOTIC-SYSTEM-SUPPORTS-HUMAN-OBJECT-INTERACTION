@@ -1,0 +1,3 @@
+/home/kuan/Work_Space/ros_ur/install/serial/lib/libserial.a
+/home/kuan/Work_Space/ros_ur/install/serial/share/serial/cmake/export_serialExport.cmake
+/home/kuan/Work_Space/ros_ur/install/serial/share/serial/cmake/export_serialExport-noconfig.cmake

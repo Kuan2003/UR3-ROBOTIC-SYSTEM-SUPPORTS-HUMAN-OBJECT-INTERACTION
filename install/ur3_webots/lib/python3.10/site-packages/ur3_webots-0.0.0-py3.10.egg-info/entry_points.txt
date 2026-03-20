@@ -1,0 +1,2 @@
+[console_scripts]
+ur3e_controller = ur3_webots.ur3e_controller:main

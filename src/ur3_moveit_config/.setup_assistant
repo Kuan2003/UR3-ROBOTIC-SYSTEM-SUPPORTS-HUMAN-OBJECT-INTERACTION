@@ -1,0 +1,25 @@
+moveit_setup_assistant_config:
+  urdf:
+    package: ur3_webots
+    relative_path: urdf/ur3_robotiq_moveit.urdf
+  srdf:
+    relative_path: config/ur3e_robotiq_moveit.srdf
+  package_settings:
+    author_name: kuan
+    author_email: quandaica03@gmail.com
+    generated_timestamp: 1773803854
+  control_xacro:
+    command:
+      - position
+    state:
+      - position
+      - velocity
+  modified_urdf:
+    xacros:
+      - control_xacro
+  control_xacro:
+    command:
+      - position
+    state:
+      - position
+      - velocity

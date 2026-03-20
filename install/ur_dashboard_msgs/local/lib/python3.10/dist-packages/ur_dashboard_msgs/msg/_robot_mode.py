@@ -1,0 +1,1 @@
+/home/kuan/Work_Space/ros_ur/build/ur_dashboard_msgs/rosidl_generator_py/ur_dashboard_msgs/msg/_robot_mode.py

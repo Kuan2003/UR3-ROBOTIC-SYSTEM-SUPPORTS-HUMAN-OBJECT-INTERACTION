@@ -1,0 +1,24 @@
+{
+  "package_name": "ur_dashboard_msgs",
+  "non_idl_tuples": [
+    "/home/kuan/Work_Space/ros_ur/src/Universal_Robots_ROS2_Driver/ur_dashboard_msgs:msg/ProgramInformation.msg",
+    "/home/kuan/Work_Space/ros_ur/src/Universal_Robots_ROS2_Driver/ur_dashboard_msgs:msg/ProgramState.msg",
+    "/home/kuan/Work_Space/ros_ur/src/Universal_Robots_ROS2_Driver/ur_dashboard_msgs:msg/RobotMode.msg",
+    "/home/kuan/Work_Space/ros_ur/src/Universal_Robots_ROS2_Driver/ur_dashboard_msgs:msg/SafetyMode.msg",
+    "/home/kuan/Work_Space/ros_ur/src/Universal_Robots_ROS2_Driver/ur_dashboard_msgs:srv/AddToLog.srv",
+    "/home/kuan/Work_Space/ros_ur/src/Universal_Robots_ROS2_Driver/ur_dashboard_msgs:srv/DownloadProgram.srv",
+    "/home/kuan/Work_Space/ros_ur/src/Universal_Robots_ROS2_Driver/ur_dashboard_msgs:srv/GetLoadedProgram.srv",
+    "/home/kuan/Work_Space/ros_ur/src/Universal_Robots_ROS2_Driver/ur_dashboard_msgs:srv/GetPrograms.srv",
+    "/home/kuan/Work_Space/ros_ur/src/Universal_Robots_ROS2_Driver/ur_dashboard_msgs:srv/GetProgramState.srv",
+    "/home/kuan/Work_Space/ros_ur/src/Universal_Robots_ROS2_Driver/ur_dashboard_msgs:srv/GetRobotMode.srv",
+    "/home/kuan/Work_Space/ros_ur/src/Universal_Robots_ROS2_Driver/ur_dashboard_msgs:srv/GetSafetyMode.srv",
+    "/home/kuan/Work_Space/ros_ur/src/Universal_Robots_ROS2_Driver/ur_dashboard_msgs:srv/IsProgramRunning.srv",
+    "/home/kuan/Work_Space/ros_ur/src/Universal_Robots_ROS2_Driver/ur_dashboard_msgs:srv/IsProgramSaved.srv",
+    "/home/kuan/Work_Space/ros_ur/src/Universal_Robots_ROS2_Driver/ur_dashboard_msgs:srv/Load.srv",
+    "/home/kuan/Work_Space/ros_ur/src/Universal_Robots_ROS2_Driver/ur_dashboard_msgs:srv/Popup.srv",
+    "/home/kuan/Work_Space/ros_ur/src/Universal_Robots_ROS2_Driver/ur_dashboard_msgs:srv/RawRequest.srv",
+    "/home/kuan/Work_Space/ros_ur/src/Universal_Robots_ROS2_Driver/ur_dashboard_msgs:srv/IsInRemoteControl.srv",
+    "/home/kuan/Work_Space/ros_ur/src/Universal_Robots_ROS2_Driver/ur_dashboard_msgs:srv/UploadProgram.srv",
+    "/home/kuan/Work_Space/ros_ur/src/Universal_Robots_ROS2_Driver/ur_dashboard_msgs:action/SetMode.action"
+  ]
+}

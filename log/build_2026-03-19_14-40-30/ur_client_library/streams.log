@@ -1,0 +1,212 @@
+[0.045s] Invoking command in '/home/kuan/Work_Space/ros_ur/build/ur_client_library': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/kuan/Work_Space/ros_ur/install/webots_ros2:/home/kuan/Work_Space/ros_ur/install/ur3_webots:/home/kuan/Work_Space/ros_ur/install/ur3_vision:/opt/ros/humble /usr/bin/cmake /home/kuan/Work_Space/ros_ur/src/Universal_Robots_Client_Library -DCMAKE_INSTALL_PREFIX=/home/kuan/Work_Space/ros_ur/install/ur_client_library
+[0.178s] -- The C compiler identification is GNU 11.4.0
+[0.311s] -- The CXX compiler identification is GNU 11.4.0
+[0.322s] -- Detecting C compiler ABI info
+[0.450s] -- Detecting C compiler ABI info - done
+[0.458s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.459s] -- Detecting C compile features
+[0.459s] -- Detecting C compile features - done
+[0.462s] -- Detecting CXX compiler ABI info
+[0.612s] -- Detecting CXX compiler ABI info - done
+[0.620s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.620s] -- Detecting CXX compile features
+[0.620s] -- Detecting CXX compile features - done
+[0.621s] [0mur_client_library: You did not request a specific build type: selecting 'RelWithDebInfo'.[0m
+[0.624s] -- Looking for pthread.h
+[0.760s] -- Looking for pthread.h - found
+[0.760s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[0.890s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[0.891s] -- Found Threads: TRUE  
+[0.891s] -- Building tests disabled.
+[0.897s] -- Configuring done
+[0.931s] -- Generating done
+[0.939s] -- Build files have been written to: /home/kuan/Work_Space/ros_ur/build/ur_client_library
+[0.948s] Invoked command in '/home/kuan/Work_Space/ros_ur/build/ur_client_library' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/kuan/Work_Space/ros_ur/install/webots_ros2:/home/kuan/Work_Space/ros_ur/install/ur3_webots:/home/kuan/Work_Space/ros_ur/install/ur3_vision:/opt/ros/humble /usr/bin/cmake /home/kuan/Work_Space/ros_ur/src/Universal_Robots_Client_Library -DCMAKE_INSTALL_PREFIX=/home/kuan/Work_Space/ros_ur/install/ur_client_library
+[0.952s] Invoking command in '/home/kuan/Work_Space/ros_ur/build/ur_client_library': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/kuan/Work_Space/ros_ur/install/webots_ros2:/home/kuan/Work_Space/ros_ur/install/ur3_webots:/home/kuan/Work_Space/ros_ur/install/ur3_vision:/opt/ros/humble /usr/bin/cmake --build /home/kuan/Work_Space/ros_ur/build/ur_client_library -- -j16 -l16
+[1.041s] [  2%] [32mBuilding CXX object CMakeFiles/urcl.dir/src/control/reverse_interface.cpp.o[0m
+[1.041s] [  2%] [32mBuilding CXX object CMakeFiles/urcl.dir/src/comm/tcp_socket.cpp.o[0m
+[1.043s] [  3%] [32mBuilding CXX object CMakeFiles/urcl.dir/src/control/script_reader.cpp.o[0m
+[1.049s] [  5%] [32mBuilding CXX object CMakeFiles/urcl.dir/src/control/trajectory_point_interface.cpp.o[0m
+[1.052s] [  6%] [32mBuilding CXX object CMakeFiles/urcl.dir/src/control/motion_primitives.cpp.o[0m
+[1.054s] [  9%] [32mBuilding CXX object CMakeFiles/urcl.dir/src/comm/tcp_server.cpp.o[0m
+[1.055s] [  9%] [32mBuilding CXX object CMakeFiles/urcl.dir/src/primary/primary_package.cpp.o[0m
+[1.055s] [ 10%] [32mBuilding CXX object CMakeFiles/urcl.dir/src/control/script_sender.cpp.o[0m
+[1.060s] [ 14%] [32mBuilding CXX object CMakeFiles/urcl.dir/src/control/script_command_interface.cpp.o[0m
+[1.060s] [ 14%] [32mBuilding CXX object CMakeFiles/urcl.dir/src/primary/robot_message.cpp.o[0m
+[1.060s] [ 14%] [32mBuilding CXX object CMakeFiles/urcl.dir/src/primary/primary_client.cpp.o[0m
+[1.067s] [ 15%] [32mBuilding CXX object CMakeFiles/urcl.dir/src/primary/robot_message/error_code_message.cpp.o[0m
+[1.074s] [ 17%] [32mBuilding CXX object CMakeFiles/urcl.dir/src/primary/robot_message/key_message.cpp.o[0m
+[1.160s] [ 18%] [32mBuilding CXX object CMakeFiles/urcl.dir/src/primary/robot_message/text_message.cpp.o[0m
+[1.166s] [ 19%] [32mBuilding CXX object CMakeFiles/urcl.dir/src/primary/robot_message/runtime_exception_message.cpp.o[0m
+[1.169s] [ 21%] [32mBuilding CXX object CMakeFiles/urcl.dir/src/primary/robot_message/version_message.cpp.o[0m
+[2.445s] [ 22%] [32mBuilding CXX object CMakeFiles/urcl.dir/src/primary/robot_state.cpp.o[0m
+[2.605s] [ 23%] [32mBuilding CXX object CMakeFiles/urcl.dir/src/primary/robot_state/kinematics_info.cpp.o[0m
+[2.788s] [ 25%] [32mBuilding CXX object CMakeFiles/urcl.dir/src/primary/robot_state/robot_mode_data.cpp.o[0m
+[2.945s] [ 26%] [32mBuilding CXX object CMakeFiles/urcl.dir/src/primary/robot_state/configuration_data.cpp.o[0m
+[3.136s] [ 27%] [32mBuilding CXX object CMakeFiles/urcl.dir/src/rtde/control_package_pause.cpp.o[0m
+[3.191s] [ 28%] [32mBuilding CXX object CMakeFiles/urcl.dir/src/rtde/control_package_setup_inputs.cpp.o[0m
+[3.218s] [ 30%] [32mBuilding CXX object CMakeFiles/urcl.dir/src/rtde/control_package_setup_outputs.cpp.o[0m
+[3.552s] [ 31%] [32mBuilding CXX object CMakeFiles/urcl.dir/src/rtde/control_package_start.cpp.o[0m
+[3.590s] [ 32%] [32mBuilding CXX object CMakeFiles/urcl.dir/src/rtde/data_package.cpp.o[0m
+[3.687s] [ 34%] [32mBuilding CXX object CMakeFiles/urcl.dir/src/rtde/get_urcontrol_version.cpp.o[0m
+[3.784s] [ 35%] [32mBuilding CXX object CMakeFiles/urcl.dir/src/rtde/request_protocol_version.cpp.o[0m
+[4.422s] [ 36%] [32mBuilding CXX object CMakeFiles/urcl.dir/src/rtde/rtde_package.cpp.o[0m
+[4.670s] [ 38%] [32mBuilding CXX object CMakeFiles/urcl.dir/src/rtde/rtde_parser.cpp.o[0m
+[5.033s] [ 39%] [32mBuilding CXX object CMakeFiles/urcl.dir/src/rtde/text_message.cpp.o[0m
+[5.145s] [ 40%] [32mBuilding CXX object CMakeFiles/urcl.dir/src/rtde/rtde_client.cpp.o[0m
+[5.166s] [ 42%] [32mBuilding CXX object CMakeFiles/urcl.dir/src/ur/ur_driver.cpp.o[0m
+[5.414s] [ 43%] [32mBuilding CXX object CMakeFiles/urcl.dir/src/ur/calibration_checker.cpp.o[0m
+[5.467s] [ 44%] [32mBuilding CXX object CMakeFiles/urcl.dir/src/ur/dashboard_client.cpp.o[0m
+[5.500s] [ 46%] [32mBuilding CXX object CMakeFiles/urcl.dir/src/ur/dashboard_client_implementation_g5.cpp.o[0m
+[5.610s] [ 47%] [32mBuilding CXX object CMakeFiles/urcl.dir/src/ur/dashboard_client_implementation_x.cpp.o[0m
+[5.669s] [ 48%] [32mBuilding CXX object CMakeFiles/urcl.dir/src/ur/instruction_executor.cpp.o[0m
+[5.820s] [ 50%] [32mBuilding CXX object CMakeFiles/urcl.dir/src/ur/tool_communication.cpp.o[0m
+[5.927s] [ 51%] [32mBuilding CXX object CMakeFiles/urcl.dir/src/ur/version_information.cpp.o[0m
+[5.928s] [ 52%] [32mBuilding CXX object CMakeFiles/urcl.dir/src/ur/robot_receive_timeout.cpp.o[0m
+[6.050s] [ 53%] [32mBuilding CXX object CMakeFiles/urcl.dir/src/rtde/rtde_writer.cpp.o[0m
+[7.009s] [ 55%] [32mBuilding CXX object CMakeFiles/urcl.dir/src/default_log_handler.cpp.o[0m
+[7.556s] [ 56%] [32mBuilding CXX object CMakeFiles/urcl.dir/src/example_robot_wrapper.cpp.o[0m
+[7.640s] [ 57%] [32mBuilding CXX object CMakeFiles/urcl.dir/src/log.cpp.o[0m
+[7.805s] [ 59%] [32mBuilding CXX object CMakeFiles/urcl.dir/src/helpers.cpp.o[0m
+[59.030s] [ 60%] [32m[1mLinking CXX shared library liburcl.so[0m
+[59.985s] [ 60%] Built target urcl
+[60.024s] [ 63%] [32mBuilding CXX object examples/CMakeFiles/primary_pipeline_calibration_example.dir/primary_pipeline_calibration.cpp.o[0m
+[60.024s] [ 63%] [32mBuilding CXX object examples/CMakeFiles/driver_example.dir/full_driver.cpp.o[0m
+[60.026s] [ 64%] [32mBuilding CXX object examples/CMakeFiles/primary_pipeline_example.dir/primary_pipeline.cpp.o[0m
+[60.027s] [ 67%] [32mBuilding CXX object examples/CMakeFiles/dashboard_example.dir/dashboard_example.cpp.o[0m
+[60.027s] [ 67%] [32mBuilding CXX object examples/CMakeFiles/rtde_client_example.dir/rtde_client.cpp.o[0m
+[60.035s] [ 68%] [32mBuilding CXX object examples/CMakeFiles/spline_example.dir/spline_example.cpp.o[0m
+[61.866s] [ 69%] [32m[1mLinking CXX executable dashboard_example[0m
+[62.047s] [ 69%] Built target dashboard_example
+[62.099s] [ 71%] [32mBuilding CXX object examples/CMakeFiles/direct_torque_control_example.dir/direct_torque_control.cpp.o[0m
+[62.099s] [ 72%] [32mBuilding CXX object examples/CMakeFiles/external_fts_through_rtde.dir/external_fts_through_rtde.cpp.o[0m
+[62.106s] [ 73%] [32mBuilding CXX object examples/CMakeFiles/instruction_executor.dir/instruction_executor.cpp.o[0m
+[62.108s] [ 75%] [32mBuilding CXX object examples/CMakeFiles/trajectory_point_interface_example.dir/trajectory_point_interface.cpp.o[0m
+[62.124s] [ 76%] [32mBuilding CXX object examples/CMakeFiles/script_command_interface_example.dir/script_command_interface.cpp.o[0m
+[62.440s] [ 77%] [32m[1mLinking CXX executable primary_pipeline_example[0m
+[62.555s] [ 78%] [32m[1mLinking CXX executable primary_pipeline_calibration_example[0m
+[62.711s] [ 78%] Built target primary_pipeline_example
+[62.722s] [ 80%] [32m[1mLinking CXX executable rtde_client_example[0m
+[62.760s] [ 81%] [32mBuilding CXX object examples/CMakeFiles/script_sender_example.dir/script_sender.cpp.o[0m
+[62.833s] [ 81%] Built target primary_pipeline_calibration_example
+[62.885s] [ 82%] [32mBuilding CXX object examples/CMakeFiles/force_mode_example.dir/force_mode_example.cpp.o[0m
+[62.991s] [ 82%] Built target rtde_client_example
+[63.038s] [ 84%] [32mBuilding CXX object examples/CMakeFiles/freedrive_example.dir/freedrive_example.cpp.o[0m
+[63.882s] [ 85%] [32m[1mLinking CXX executable driver_example[0m
+[63.965s] [ 86%] [32m[1mLinking CXX executable script_sender_example[0m
+[64.167s] [ 88%] [32m[1mLinking CXX executable spline_example[0m
+[64.178s] [ 88%] Built target driver_example
+[64.223s] [ 88%] Built target script_sender_example
+[64.225s] [ 89%] [32mBuilding CXX object examples/CMakeFiles/tool_contact_example.dir/tool_contact_example.cpp.o[0m
+[64.433s] [ 89%] Built target spline_example
+[65.593s] [ 90%] [32m[1mLinking CXX executable trajectory_point_interface_example[0m
+[65.754s] [ 92%] [32m[1mLinking CXX executable direct_torque_control_example[0m
+[65.799s] [ 92%] Built target trajectory_point_interface_example
+[65.955s] [ 92%] Built target direct_torque_control_example
+[65.984s] [ 93%] [32m[1mLinking CXX executable script_command_interface_example[0m
+[66.137s] [ 94%] [32m[1mLinking CXX executable force_mode_example[0m
+[66.163s] [ 96%] [32m[1mLinking CXX executable freedrive_example[0m
+[66.197s] [ 96%] Built target script_command_interface_example
+[66.207s] [ 97%] [32m[1mLinking CXX executable instruction_executor[0m
+[66.301s] [ 98%] [32m[1mLinking CXX executable external_fts_through_rtde[0m
+[66.370s] [ 98%] Built target freedrive_example
+[66.378s] [ 98%] Built target force_mode_example
+[66.419s] [ 98%] Built target instruction_executor
+[66.486s] [ 98%] Built target external_fts_through_rtde
+[66.943s] [100%] [32m[1mLinking CXX executable tool_contact_example[0m
+[67.083s] [100%] Built target tool_contact_example
+[67.102s] Invoked command in '/home/kuan/Work_Space/ros_ur/build/ur_client_library' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/kuan/Work_Space/ros_ur/install/webots_ros2:/home/kuan/Work_Space/ros_ur/install/ur3_webots:/home/kuan/Work_Space/ros_ur/install/ur3_vision:/opt/ros/humble /usr/bin/cmake --build /home/kuan/Work_Space/ros_ur/build/ur_client_library -- -j16 -l16
+[67.105s] Invoking command in '/home/kuan/Work_Space/ros_ur/build/ur_client_library': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/kuan/Work_Space/ros_ur/install/webots_ros2:/home/kuan/Work_Space/ros_ur/install/ur3_webots:/home/kuan/Work_Space/ros_ur/install/ur3_vision:/opt/ros/humble /usr/bin/cmake --install /home/kuan/Work_Space/ros_ur/build/ur_client_library
+[67.115s] -- Install configuration: "RelWithDebInfo"
+[67.116s] -- Installing: /home/kuan/Work_Space/ros_ur/install/ur_client_library/lib/liburcl.so
+[67.154s] -- Installing: /home/kuan/Work_Space/ros_ur/install/ur_client_library/include
+[67.154s] -- Installing: /home/kuan/Work_Space/ros_ur/install/ur_client_library/include/ur_client_library
+[67.155s] -- Installing: /home/kuan/Work_Space/ros_ur/install/ur_client_library/include/ur_client_library/exceptions.h
+[67.155s] -- Installing: /home/kuan/Work_Space/ros_ur/install/ur_client_library/include/ur_client_library/queue
+[67.155s] -- Installing: /home/kuan/Work_Space/ros_ur/install/ur_client_library/include/ur_client_library/queue/readerwriterqueue.h
+[67.155s] -- Installing: /home/kuan/Work_Space/ros_ur/install/ur_client_library/include/ur_client_library/queue/.clang-tidy
+[67.156s] -- Installing: /home/kuan/Work_Space/ros_ur/install/ur_client_library/include/ur_client_library/queue/atomicops.h
+[67.156s] -- Installing: /home/kuan/Work_Space/ros_ur/install/ur_client_library/include/ur_client_library/queue/LICENSE.md
+[67.156s] -- Installing: /home/kuan/Work_Space/ros_ur/install/ur_client_library/include/ur_client_library/primary
+[67.157s] -- Installing: /home/kuan/Work_Space/ros_ur/install/ur_client_library/include/ur_client_library/primary/primary_consumer.h
+[67.157s] -- Installing: /home/kuan/Work_Space/ros_ur/install/ur_client_library/include/ur_client_library/primary/robot_message
+[67.157s] -- Installing: /home/kuan/Work_Space/ros_ur/install/ur_client_library/include/ur_client_library/primary/robot_message/text_message.h
+[67.157s] -- Installing: /home/kuan/Work_Space/ros_ur/install/ur_client_library/include/ur_client_library/primary/robot_message/key_message.h
+[67.157s] -- Installing: /home/kuan/Work_Space/ros_ur/install/ur_client_library/include/ur_client_library/primary/robot_message/error_code_message.h
+[67.158s] -- Installing: /home/kuan/Work_Space/ros_ur/install/ur_client_library/include/ur_client_library/primary/robot_message/runtime_exception_message.h
+[67.158s] -- Installing: /home/kuan/Work_Space/ros_ur/install/ur_client_library/include/ur_client_library/primary/robot_message/version_message.h
+[67.158s] -- Installing: /home/kuan/Work_Space/ros_ur/install/ur_client_library/include/ur_client_library/primary/robot_state
+[67.158s] -- Installing: /home/kuan/Work_Space/ros_ur/install/ur_client_library/include/ur_client_library/primary/robot_state/configuration_data.h
+[67.158s] -- Installing: /home/kuan/Work_Space/ros_ur/install/ur_client_library/include/ur_client_library/primary/robot_state/kinematics_info.h
+[67.158s] -- Installing: /home/kuan/Work_Space/ros_ur/install/ur_client_library/include/ur_client_library/primary/robot_state/robot_mode_data.h
+[67.158s] -- Installing: /home/kuan/Work_Space/ros_ur/install/ur_client_library/include/ur_client_library/primary/primary_client.h
+[67.159s] -- Installing: /home/kuan/Work_Space/ros_ur/install/ur_client_library/include/ur_client_library/primary/primary_parser.h
+[67.159s] -- Installing: /home/kuan/Work_Space/ros_ur/install/ur_client_library/include/ur_client_library/primary/abstract_primary_consumer.h
+[67.159s] -- Installing: /home/kuan/Work_Space/ros_ur/install/ur_client_library/include/ur_client_library/primary/.clang-tidy
+[67.159s] -- Installing: /home/kuan/Work_Space/ros_ur/install/ur_client_library/include/ur_client_library/primary/package_header.h
+[67.159s] -- Installing: /home/kuan/Work_Space/ros_ur/install/ur_client_library/include/ur_client_library/primary/primary_package.h
+[67.160s] -- Installing: /home/kuan/Work_Space/ros_ur/install/ur_client_library/include/ur_client_library/primary/robot_state.h
+[67.160s] -- Installing: /home/kuan/Work_Space/ros_ur/install/ur_client_library/include/ur_client_library/primary/robot_message.h
+[67.160s] -- Installing: /home/kuan/Work_Space/ros_ur/install/ur_client_library/include/ur_client_library/default_log_handler.h
+[67.160s] -- Installing: /home/kuan/Work_Space/ros_ur/install/ur_client_library/include/ur_client_library/control
+[67.161s] -- Installing: /home/kuan/Work_Space/ros_ur/install/ur_client_library/include/ur_client_library/control/script_reader.h
+[67.161s] -- Installing: /home/kuan/Work_Space/ros_ur/install/ur_client_library/include/ur_client_library/control/trajectory_point_interface.h
+[67.161s] -- Installing: /home/kuan/Work_Space/ros_ur/install/ur_client_library/include/ur_client_library/control/script_sender.h
+[67.161s] -- Installing: /home/kuan/Work_Space/ros_ur/install/ur_client_library/include/ur_client_library/control/script_command_interface.h
+[67.161s] -- Installing: /home/kuan/Work_Space/ros_ur/install/ur_client_library/include/ur_client_library/control/reverse_interface.h
+[67.161s] -- Installing: /home/kuan/Work_Space/ros_ur/install/ur_client_library/include/ur_client_library/control/motion_primitives.h
+[67.161s] -- Installing: /home/kuan/Work_Space/ros_ur/install/ur_client_library/include/ur_client_library/log.h
+[67.161s] -- Installing: /home/kuan/Work_Space/ros_ur/install/ur_client_library/include/ur_client_library/ur
+[67.162s] -- Installing: /home/kuan/Work_Space/ros_ur/install/ur_client_library/include/ur_client_library/ur/datatypes.h
+[67.162s] -- Installing: /home/kuan/Work_Space/ros_ur/install/ur_client_library/include/ur_client_library/ur/calibration_checker.h
+[67.162s] -- Installing: /home/kuan/Work_Space/ros_ur/install/ur_client_library/include/ur_client_library/ur/version_information.h
+[67.162s] -- Installing: /home/kuan/Work_Space/ros_ur/install/ur_client_library/include/ur_client_library/ur/dashboard_client_implementation_g5.h
+[67.163s] -- Installing: /home/kuan/Work_Space/ros_ur/install/ur_client_library/include/ur_client_library/ur/instruction_executor.h
+[67.163s] -- Installing: /home/kuan/Work_Space/ros_ur/install/ur_client_library/include/ur_client_library/ur/dashboard_client_implementation.h
+[67.163s] -- Installing: /home/kuan/Work_Space/ros_ur/install/ur_client_library/include/ur_client_library/ur/tool_communication.h
+[67.163s] -- Installing: /home/kuan/Work_Space/ros_ur/install/ur_client_library/include/ur_client_library/ur/robot_receive_timeout.h
+[67.163s] -- Installing: /home/kuan/Work_Space/ros_ur/install/ur_client_library/include/ur_client_library/ur/ur_driver.h
+[67.163s] -- Installing: /home/kuan/Work_Space/ros_ur/install/ur_client_library/include/ur_client_library/ur/dashboard_client_implementation_x.h
+[67.164s] -- Installing: /home/kuan/Work_Space/ros_ur/install/ur_client_library/include/ur_client_library/ur/dashboard_client.h
+[67.164s] -- Installing: /home/kuan/Work_Space/ros_ur/install/ur_client_library/include/ur_client_library/comm
+[67.164s] -- Installing: /home/kuan/Work_Space/ros_ur/install/ur_client_library/include/ur_client_library/comm/package.h
+[67.164s] -- Installing: /home/kuan/Work_Space/ros_ur/install/ur_client_library/include/ur_client_library/comm/pipeline.h
+[67.164s] -- Installing: /home/kuan/Work_Space/ros_ur/install/ur_client_library/include/ur_client_library/comm/producer.h
+[67.165s] -- Installing: /home/kuan/Work_Space/ros_ur/install/ur_client_library/include/ur_client_library/comm/socket_t.h
+[67.165s] -- Installing: /home/kuan/Work_Space/ros_ur/install/ur_client_library/include/ur_client_library/comm/parser.h
+[67.165s] -- Installing: /home/kuan/Work_Space/ros_ur/install/ur_client_library/include/ur_client_library/comm/control_mode.h
+[67.165s] -- Installing: /home/kuan/Work_Space/ros_ur/install/ur_client_library/include/ur_client_library/comm/stream.h
+[67.165s] -- Installing: /home/kuan/Work_Space/ros_ur/install/ur_client_library/include/ur_client_library/comm/bin_parser.h
+[67.165s] -- Installing: /home/kuan/Work_Space/ros_ur/install/ur_client_library/include/ur_client_library/comm/tcp_socket.h
+[67.165s] -- Installing: /home/kuan/Work_Space/ros_ur/install/ur_client_library/include/ur_client_library/comm/tcp_server.h
+[67.165s] -- Installing: /home/kuan/Work_Space/ros_ur/install/ur_client_library/include/ur_client_library/comm/shell_consumer.h
+[67.166s] -- Installing: /home/kuan/Work_Space/ros_ur/install/ur_client_library/include/ur_client_library/comm/package_serializer.h
+[67.166s] -- Installing: /home/kuan/Work_Space/ros_ur/install/ur_client_library/include/ur_client_library/example_robot_wrapper.h
+[67.166s] -- Installing: /home/kuan/Work_Space/ros_ur/install/ur_client_library/include/ur_client_library/helpers.h
+[67.166s] -- Installing: /home/kuan/Work_Space/ros_ur/install/ur_client_library/include/ur_client_library/types.h
+[67.166s] -- Installing: /home/kuan/Work_Space/ros_ur/install/ur_client_library/include/ur_client_library/rtde
+[67.166s] -- Installing: /home/kuan/Work_Space/ros_ur/install/ur_client_library/include/ur_client_library/rtde/text_message.h
+[67.167s] -- Installing: /home/kuan/Work_Space/ros_ur/install/ur_client_library/include/ur_client_library/rtde/data_package.h
+[67.167s] -- Installing: /home/kuan/Work_Space/ros_ur/install/ur_client_library/include/ur_client_library/rtde/rtde_client.h
+[67.167s] -- Installing: /home/kuan/Work_Space/ros_ur/install/ur_client_library/include/ur_client_library/rtde/control_package_start.h
+[67.167s] -- Installing: /home/kuan/Work_Space/ros_ur/install/ur_client_library/include/ur_client_library/rtde/control_package_pause.h
+[67.167s] -- Installing: /home/kuan/Work_Space/ros_ur/install/ur_client_library/include/ur_client_library/rtde/.clang-tidy
+[67.168s] -- Installing: /home/kuan/Work_Space/ros_ur/install/ur_client_library/include/ur_client_library/rtde/control_package_setup_outputs.h
+[67.168s] -- Installing: /home/kuan/Work_Space/ros_ur/install/ur_client_library/include/ur_client_library/rtde/rtde_parser.h
+[67.168s] -- Installing: /home/kuan/Work_Space/ros_ur/install/ur_client_library/include/ur_client_library/rtde/package_header.h
+[67.168s] -- Installing: /home/kuan/Work_Space/ros_ur/install/ur_client_library/include/ur_client_library/rtde/control_package_setup_inputs.h
+[67.168s] -- Installing: /home/kuan/Work_Space/ros_ur/install/ur_client_library/include/ur_client_library/rtde/request_protocol_version.h
+[67.168s] -- Installing: /home/kuan/Work_Space/ros_ur/install/ur_client_library/include/ur_client_library/rtde/rtde_package.h
+[67.169s] -- Installing: /home/kuan/Work_Space/ros_ur/install/ur_client_library/include/ur_client_library/rtde/rtde_writer.h
+[67.169s] -- Installing: /home/kuan/Work_Space/ros_ur/install/ur_client_library/include/ur_client_library/rtde/get_urcontrol_version.h
+[67.169s] -- Installing: /home/kuan/Work_Space/ros_ur/install/ur_client_library/lib/cmake/ur_client_library/urclTargets.cmake
+[67.169s] -- Installing: /home/kuan/Work_Space/ros_ur/install/ur_client_library/lib/cmake/ur_client_library/urclTargets-relwithdebinfo.cmake
+[67.170s] -- Installing: /home/kuan/Work_Space/ros_ur/install/ur_client_library/lib/ur_client_library/start_ursim.sh
+[67.170s] -- Installing: /home/kuan/Work_Space/ros_ur/install/ur_client_library/lib/cmake/ur_client_library/ur_client_libraryConfig.cmake
+[67.171s] -- Installing: /home/kuan/Work_Space/ros_ur/install/ur_client_library/share/ur_client_library/package.xml
+[67.171s] -- Installing: /home/kuan/Work_Space/ros_ur/install/ur_client_library/share/ament_index/resource_index/packages/ur_client_library
+[67.172s] -- Installing: /home/kuan/Work_Space/ros_ur/install/ur_client_library/share/ur_client_library/hook/ament_prefix_path.dsv
+[67.172s] -- Installing: /home/kuan/Work_Space/ros_ur/install/ur_client_library/share/ur_client_library/hook/ros_package_path.dsv
+[67.172s] -- Installing: /home/kuan/Work_Space/ros_ur/install/ur_client_library/share/ur_client_library/resources
+[67.173s] -- Installing: /home/kuan/Work_Space/ros_ur/install/ur_client_library/share/ur_client_library/resources/external_control.urscript
+[67.176s] Invoked command in '/home/kuan/Work_Space/ros_ur/build/ur_client_library' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/kuan/Work_Space/ros_ur/install/webots_ros2:/home/kuan/Work_Space/ros_ur/install/ur3_webots:/home/kuan/Work_Space/ros_ur/install/ur3_vision:/opt/ros/humble /usr/bin/cmake --install /home/kuan/Work_Space/ros_ur/build/ur_client_library

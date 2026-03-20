@@ -1,0 +1,1 @@
+/home/kuan/Work_Space/ros_ur/build/ur_msgs/rosidl_generator_c/ur_msgs/srv/detail/get_robot_software_version__type_support.h

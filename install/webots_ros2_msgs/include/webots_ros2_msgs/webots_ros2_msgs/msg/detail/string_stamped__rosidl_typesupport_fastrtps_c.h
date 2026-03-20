@@ -1,0 +1,1 @@
+/home/kuan/Work_Space/ros_ur/build/webots_ros2_msgs/rosidl_typesupport_fastrtps_c/webots_ros2_msgs/msg/detail/string_stamped__rosidl_typesupport_fastrtps_c.h
